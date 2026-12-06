@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T04:04:56.059710+00:00",
+  "generated_at": "2026-12-06T13:19:28.733801+00:00",
   "indices": {
     "nifty50": {
       "price": 25698.9,
@@ -68,7 +68,7 @@
         25698.900390625
       ],
       "ok": true,
-      "updated_at": "2026-12-06T04:04:54.605903+00:00"
+      "updated_at": "2026-12-06T13:19:26.296198+00:00"
     },
     "sensex": {
       "price": 83796.94,
@@ -137,7 +137,7 @@
         83796.9375
       ],
       "ok": true,
-      "updated_at": "2026-12-06T04:04:54.661289+00:00"
+      "updated_at": "2026-12-06T13:19:26.366348+00:00"
     },
     "banknifty": {
       "price": 64118.75,
@@ -206,7 +206,7 @@
         64118.75
       ],
       "ok": true,
-      "updated_at": "2026-12-06T04:04:54.716105+00:00"
+      "updated_at": "2026-12-06T13:19:26.463823+00:00"
     },
     "vix": {
       "price": 15.06,
@@ -275,7 +275,7 @@
         15.0600004196167
       ],
       "ok": true,
-      "updated_at": "2026-12-06T04:04:54.771272+00:00"
+      "updated_at": "2026-12-06T13:19:26.533857+00:00"
     },
     "usdinr": {
       "price": 92.98,
@@ -344,145 +344,23 @@
         92.95999908447266
       ],
       "ok": true,
-      "updated_at": "2026-12-06T04:04:54.845618+00:00"
+      "updated_at": "2026-12-06T13:19:26.624842+00:00"
     },
     "gold": {
       "price": 3783.3,
       "change": 12.4,
       "pct": 0.3288,
-      "closes": [
-        3790.199951171875,
-        3791.199951171875,
-        3787.5,
-        3791.699951171875,
-        3796.699951171875,
-        3793.0,
-        3791.89990234375,
-        3784.60009765625,
-        3788.39990234375,
-        3788.39990234375,
-        3786.300048828125,
-        3787.5,
-        3783.60009765625,
-        3786.39990234375,
-        3783.39990234375,
-        3781.89990234375,
-        3780.60009765625,
-        3782.800048828125,
-        3784.39990234375,
-        3784.39990234375,
-        3781.699951171875,
-        3790.199951171875,
-        3790.5,
-        3791.300048828125,
-        3795.300048828125,
-        3806.699951171875,
-        3808.39990234375,
-        3810.0,
-        3813.0,
-        3807.699951171875,
-        3801.89990234375,
-        3806.199951171875,
-        3808.300048828125,
-        3805.0,
-        3809.10009765625,
-        3808.89990234375,
-        3811.5,
-        3812.60009765625,
-        3810.0,
-        3810.5,
-        3808.0,
-        3805.5,
-        3807.300048828125,
-        3811.89990234375,
-        3808.5,
-        3811.800048828125,
-        3808.5,
-        3811.0,
-        3807.800048828125,
-        3805.60009765625,
-        3808.800048828125,
-        3809.199951171875,
-        3810.10009765625,
-        3808.699951171875,
-        3813.300048828125,
-        3815.0,
-        3814.699951171875,
-        3815.699951171875,
-        3820.39990234375,
-        3783.300048828125
-      ],
+      "closes": [],
       "ok": true,
-      "updated_at": "2026-12-06T04:04:54.901204+00:00"
+      "updated_at": "2026-12-06T13:19:26.687100+00:00"
     },
     "crude": {
       "price": 83.15,
       "change": -1.21,
       "pct": -1.4343,
-      "closes": [
-        82.88999938964844,
-        82.80000305175781,
-        82.72000122070312,
-        82.83000183105469,
-        82.91999816894531,
-        82.9000015258789,
-        82.87999725341797,
-        82.86000061035156,
-        82.86000061035156,
-        82.86000061035156,
-        82.83000183105469,
-        82.62000274658203,
-        82.80000305175781,
-        82.87999725341797,
-        82.86000061035156,
-        82.87999725341797,
-        82.94999694824219,
-        83.05000305175781,
-        83.05000305175781,
-        83.18000030517578,
-        83.19999694824219,
-        83.1500015258789,
-        83.26000213623047,
-        83.30999755859375,
-        83.19000244140625,
-        83.18000030517578,
-        83.30000305175781,
-        83.26000213623047,
-        83.0199966430664,
-        83.16999816894531,
-        83.25,
-        83.25,
-        83.2699966430664,
-        83.26000213623047,
-        83.19999694824219,
-        83.08999633789062,
-        83.13999938964844,
-        83.08000183105469,
-        83.0199966430664,
-        83.01000213623047,
-        82.95999908447266,
-        83.06999969482422,
-        83.1500015258789,
-        83.19000244140625,
-        83.16000366210938,
-        83.19000244140625,
-        83.19999694824219,
-        83.25,
-        83.19999694824219,
-        83.0999984741211,
-        83.05999755859375,
-        83.0199966430664,
-        83.0199966430664,
-        83.0199966430664,
-        83.0199966430664,
-        83.04000091552734,
-        83.05999755859375,
-        83.08000183105469,
-        83.08999633789062,
-        83.1500015258789
-      ],
+      "closes": [],
       "ok": true,
-      "updated_at": "2026-12-06T04:04:54.961758+00:00"
+      "updated_at": "2026-12-06T13:19:26.781495+00:00"
     },
     "us10y": {
       "price": 5.022,
@@ -551,43 +429,43 @@
         5.022000312805176
       ],
       "ok": true,
-      "updated_at": "2026-12-06T04:04:55.015644+00:00"
+      "updated_at": "2026-12-06T13:19:26.846383+00:00"
     }
   },
   "feeds": {
     "et": {
       "ok": true,
-      "updated_at": "2026-12-06T04:04:55.073334+00:00",
+      "updated_at": "2026-12-06T13:19:27.005584+00:00",
       "items": [
         {
-          "title": "AI can crunch numbers and value businesses. But can it make you a better investor? Aswath Damodaran offers a reality check",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/ai-can-crunch-numbers-and-value-businesses-but-can-it-make-you-a-better-investor-aswath-damodaran-offers-a-reality-check/articleshow/136477648.cms",
-          "pubDate": "2026-12-05T16:22:35+05:30"
+          "title": "Bharti Airtel, Eternal among 8 largecap stocks Axis Securities sees rising up to 23%",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/bharti-airtel-eternal-among-8-largecap-stocks-axis-securities-sees-rising-up-to-23/slideshow/136496576.cms",
+          "pubDate": "2026-12-06T14:19:50+05:30"
         },
         {
-          "title": "NFO Update: HDFC Mutual Fund launches Equity Ex-Top 100 Long-Short Fund through its SIF platform H-SIF",
-          "link": "https://economictimes.indiatimes.com/mf/mf-news/nfo-update-hdfc-mutual-fund-launches-equity-ex-top-100-long-short-fund-through-its-sif-platform-h-sif/articleshow/136477502.cms",
-          "pubDate": "2026-12-05T16:10:53+05:30"
+          "title": "SpiceJet Q4 loss widens to Rs 705 crore, revenue falls 6%",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-posts-rs-1843-crore-net-loss-in-fy26-revenue-falls-12-yoy/articleshow/136495774.cms",
+          "pubDate": "2026-12-06T13:21:41+05:30"
         },
         {
-          "title": "Dalal Street week ahead: Consolidation likely as Nifty approaches key resistance",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/dalal-street-week-ahead-consolidation-likely-as-nifty-approaches-key-resistance/articleshow/136476701.cms",
-          "pubDate": "2026-12-05T15:33:22+05:30"
+          "title": "8 smallcap mutual funds struggle with 5-year performance consistency in Q2 review",
+          "link": "https://economictimes.indiatimes.com/mf/analysis/8-smallcap-mutual-funds-struggle-with-5-year-performance-consistency-in-q2-review-did-you-invest-in-any/slideshow/136493515.cms",
+          "pubDate": "2026-12-06T10:19:42+05:30"
         },
         {
-          "title": "Wall Street's big money-makers: These 11 S&amp;P 500 stocks deliver up to 759% returns in 2026",
-          "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-big-money-makers-these-11-sampp-500-stocks-deliver-up-to-759-returns-in-2026/market-winners/slideshow/136476634.cms",
-          "pubDate": "2026-12-05T15:23:36+05:30"
+          "title": "Equity mutual funds lose up to 5% in a week. Check top movers",
+          "link": "https://economictimes.indiatimes.com/mf/analysis/equity-mutual-funds-lose-up-to-5-in-a-week-check-top-movers/slideshow/136493409.cms",
+          "pubDate": "2026-12-06T10:14:28+05:30"
         },
         {
-          "title": "Roy R. Neuberger’s 10 golden rules of investing: Lessons every stock market investor should know",
-          "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/roy-r-neubergers-10-golden-rules-of-investing-lessons-every-stock-market-investor-should-know/articleshow/136475940.cms",
-          "pubDate": "2026-12-05T14:59:46+05:30"
+          "title": "Empower India among 4 penny stocks that crashed up to 71% in six months",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/empower-india-among-4-penny-stocks-that-crashed-up-to-71-in-six-months/slideshow/136493244.cms",
+          "pubDate": "2026-12-06T09:57:33+05:30"
         },
         {
-          "title": "Foreign investors switch gears, sell Rs 1,552 crore in 2 days after record Nov inflows: Is the FII party losing steam?",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/foreign-investors-switch-gears-sell-rs-1552-crore-in-2-days-after-record-nov-inflows-is-the-fii-party-losing-steam/articleshow/136475897.cms",
-          "pubDate": "2026-12-05T14:58:02+05:30"
+          "title": "11 mutual funds, 1 SIF set to open for subscription this week",
+          "link": "https://economictimes.indiatimes.com/mf/analysis/11-mutual-funds-and-1-sif-set-to-open-for-subscription-this-week-check-dates-and-key-details/slideshow/136493088.cms",
+          "pubDate": "2026-12-06T09:37:10+05:30"
         },
         {
           "title": "IPO Calendar: Issues worth Rs 3,300 crore lined up this week; Mahanadi Coalfields set for listing",
@@ -713,7 +591,7 @@
     },
     "mc": {
       "ok": true,
-      "updated_at": "2026-12-06T04:04:55.157337+00:00",
+      "updated_at": "2026-12-06T13:19:27.163573+00:00",
       "items": [
         {
           "title": "Buy HDFC Bank; target of Rs 1,850: ICICI Securities",
@@ -794,8 +672,58 @@
     },
     "lm": {
       "ok": true,
-      "updated_at": "2026-12-06T04:04:55.212508+00:00",
+      "updated_at": "2026-12-06T13:19:27.233263+00:00",
       "items": [
+        {
+          "title": "Top stocks to buy: Kkunal Parar of Choice Broking recommends three shares for next week | Target, stop loss",
+          "link": "https://www.livemint.com/market/stock-market-news/top-stocks-to-buy-kkunal-parar-of-choice-broking-recommends-three-shares-for-next-week-target-stop-loss-11796557969947.html",
+          "pubDate": "2026-12-06T17:52:54+05:30"
+        },
+        {
+          "title": "Gold price prediction: How Fed rate hike will affect gold rates in India? Impact on yellow metal decoded here",
+          "link": "https://www.livemint.com/market/commodities/gold-price-prediction-how-fed-rate-hike-will-affect-gold-rates-in-india-impact-on-yellow-metal-decoded-here-11796555110164.html",
+          "pubDate": "2026-12-06T17:09:46+05:30"
+        },
+        {
+          "title": "UK Homebuilder Selloff Nets Short Sellers £192 Million in a Week",
+          "link": "https://www.livemint.com/market/uk-homebuilder-selloff-nets-short-sellers-192-million-in-a-week-11796553323065.html",
+          "pubDate": "2026-12-06T16:05:22+05:30"
+        },
+        {
+          "title": "How Fed rate hike will affect Indian stock market? Impact on Sensex, Nifty decoded here",
+          "link": "https://www.livemint.com/market/stock-market-news/how-fed-rate-hike-will-affect-indian-stock-market-impact-on-sensex-nifty-decoded-here-11796547579214.html",
+          "pubDate": "2026-12-06T15:28:52+05:30"
+        },
+        {
+          "title": "Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends Havells India, DLF, HDFC Bank shares | Target, stop-loss",
+          "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-havells-india-dlf-hdfc-bank-shares-target-stoploss-11796546091530.html",
+          "pubDate": "2026-12-06T14:24:59+05:30"
+        },
+        {
+          "title": "Raymond vs Azad Engineering vs PTC Industries: Which is a better defence stock to buy? Experts' views, target, stoploss",
+          "link": "https://www.livemint.com/market/stock-market-news/raymond-vs-azad-engineering-vs-ptc-industries-which-is-a-better-defence-stock-to-buy-experts-views-target-stoploss-11796544376332.html",
+          "pubDate": "2026-12-06T13:58:36+05:30"
+        },
+        {
+          "title": "Anthropic vs NVIDIA: Which stock to buy amid AI warnings? Experts' views, target price, stop-loss",
+          "link": "https://www.livemint.com/market/stock-market-news/anthropic-vs-nvidia-which-stock-to-buy-amid-ai-warnings-experts-views-target-price-stoploss-11796544252978.html",
+          "pubDate": "2026-12-06T13:57:18+05:30"
+        },
+        {
+          "title": "Bitcoin prices plunge below $42,000 for first time in 3 yrs on AI-driven threats; Standard Chartered cuts forecast",
+          "link": "https://www.livemint.com/market/cryptocurrency/bitcoin-prices-plunge-below-42-000-for-first-time-in-3-years-standard-chartered-cuts-forecast-for-2027-11796538439922.html",
+          "pubDate": "2026-12-06T12:54:21+05:30"
+        },
+        {
+          "title": "Top dividend yield stocks to buy in December 2026: ONGC, Coal India among 10 shares paying highest dividend | Full list",
+          "link": "https://www.livemint.com/market/stock-market-news/top-dividend-yield-stocks-to-buy-in-december-2026-ongc-coal-india-among-10-shares-paying-highest-dividend-full-list-11796534952896.html",
+          "pubDate": "2026-12-06T11:37:44+05:30"
+        },
+        {
+          "title": "Stock market outlook: US Fed meeting to FII flows - 5 factors that will dictate Sensex, Nifty next week",
+          "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-us-fed-meeting-to-fii-flows-5-factors-that-will-dictate-sensex-nifty-next-week-11796530116057.html",
+          "pubDate": "2026-12-06T10:42:56+05:30"
+        },
         {
           "title": "Gold, silver rates today, 6 December: Will MCX price rally in India continue after US Fed meeting? Experts views, target",
           "link": "https://www.livemint.com/market/commodities/gold-silver-rates-today-6-december-will-mcx-price-rally-in-india-continue-after-us-fed-meeting-experts-views-target-11796491462827.html",
@@ -895,56 +823,6 @@
           "title": "Berkshire’s stock after Buffett",
           "link": "https://www.livemint.com/market/stock-market-news/berkshires-stock-after-buffett-11796445174550.html",
           "pubDate": "2026-12-05T10:08:01+05:30"
-        },
-        {
-          "title": "Upcoming dividend, stock split, bonus issue record dates next week, Dec 7-11: Patanjali Foods, JOJO, CKK Retail, more",
-          "link": "https://www.livemint.com/market/stock-market-news/upcoming-dividend-stock-split-bonus-issue-record-dates-next-week-dec-7-11-patanjali-foods-jojo-ckk-retail-more-11796444162199.html",
-          "pubDate": "2026-12-05T09:58:32+05:30"
-        },
-        {
-          "title": "Four large-cap stocks with strong revenue growth in Q2FY27",
-          "link": "https://www.livemint.com/market/stock-market-news/largecap-stocks-large-cap-stocks-in-india-large-cap-stocks-to-watch-11796373300721.html",
-          "pubDate": "2026-12-05T07:00:22+05:30"
-        },
-        {
-          "title": "Razorpay heads to IPO with a profitable core and costly new bets to fund",
-          "link": "https://www.livemint.com/market/ipo/razorpay-heads-to-ipo-with-a-profitable-core-and-costly-new-bets-to-fund-11796378553896.html",
-          "pubDate": "2026-12-05T06:00:38+05:30"
-        },
-        {
-          "title": "Bitcoin’s Rout Rattles Crypto’s Pioneers and Wall Street Buyers",
-          "link": "https://www.livemint.com/market/bitcoins-rout-rattles-crypto-s-pioneers-and-wall-street-buyers-11796415795592.html",
-          "pubDate": "2026-12-05T01:53:15+05:30"
-        },
-        {
-          "title": "Dollar drops after jobs report but set for weekly gain",
-          "link": "https://www.livemint.com/market/dollar-drops-after-jobs-report-but-set-for-weekly-gain-11796413888411.html",
-          "pubDate": "2026-12-05T01:21:27+05:30"
-        },
-        {
-          "title": "Oil falls after US employment declines, crude inventories build",
-          "link": "https://www.livemint.com/market/oil-falls-after-us-employment-declines-crude-inventories-build-11796412789256.html",
-          "pubDate": "2026-12-05T01:03:08+05:30"
-        },
-        {
-          "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
-          "link": "https://www.livemint.com/market/gold-heads-for-second-weekly-gain-as-weak-us-jobs-data-eases-higher-rate-worries-11796412291381.html",
-          "pubDate": "2026-12-05T00:54:50+05:30"
-        },
-        {
-          "title": "Nvidia, AMD, Broadcom, Intel shares tumble up to 14%: Why are AI chip stocks sinking again?",
-          "link": "https://www.livemint.com/market/stock-market-news/nvidia-amd-broadcom-intel-shares-tumble-up-to-14-why-are-ai-chip-stocks-sinking-again-11796407449682.html",
-          "pubDate": "2026-12-04T23:47:40+05:30"
-        },
-        {
-          "title": "AI breakthrough rattles Bitcoin: Why are fears over post-quantum cryptography triggering a sell-off?",
-          "link": "https://www.livemint.com/market/stock-market-news/ai-breakthrough-rattles-bitcoin-why-are-fears-over-post-quantum-cryptography-triggering-a-selloff-11796398396627.html",
-          "pubDate": "2026-12-04T23:04:57+05:30"
-        },
-        {
-          "title": "Flipkart ESOP liquidity: Walmart allows employees to cash out 5-8% of vested options at  ₹713.40, says report",
-          "link": "https://www.livemint.com/market/stock-market-news/flipkart-esop-liquidity-walmart-allows-employees-to-cash-out-5-8-of-vested-options-at-rs-713-40-says-report-11796400007788.html",
-          "pubDate": "2026-12-04T22:49:04+05:30"
         }
       ]
     },
@@ -1106,7 +984,7 @@
     },
     "rbi": {
       "ok": true,
-      "updated_at": "2026-12-06T04:04:56.059695+00:00",
+      "updated_at": "2026-12-06T13:19:28.733786+00:00",
       "items": [
         {
           "title": "RBI invites public comments on the draft Framework for Issuance of Bonds by banks",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:19:28.733801+00:00",
+  "generated_at": "2026-12-06T21:23:07.763680+00:00",
   "indices": {
     "nifty50": {
       "price": 25698.9,
@@ -7,29 +7,29 @@
       "pct": 0.1965,
       "closes": [
         25750.19921875,
-        25767.5,
-        25779.80078125,
+        25767.05078125,
+        25780.30078125,
         25768.400390625,
         25770.650390625,
         25742.55078125,
         25782.94921875,
         25788.400390625,
-        25781.599609375,
+        25782.30078125,
         25782.44921875,
         25774.650390625,
         25782.05078125,
         25751.650390625,
         25731.599609375,
         25709.25,
-        25711.650390625,
+        25711.400390625,
         25695.650390625,
         25723.599609375,
         25687.400390625,
-        25695.0,
+        25695.44921875,
         25696.80078125,
         25713.349609375,
         25684.55078125,
-        25704.650390625,
+        25704.900390625,
         25705.099609375,
         25694.19921875,
         25675.650390625,
@@ -39,27 +39,27 @@
         25706.900390625,
         25730.349609375,
         25709.94921875,
-        25711.94921875,
+        25712.349609375,
         25709.599609375,
         25707.25,
-        25712.150390625,
-        25725.650390625,
+        25712.099609375,
+        25725.599609375,
         25710.94921875,
         25730.69921875,
-        25728.80078125,
+        25729.19921875,
         25726.75,
         25725.400390625,
         25714.650390625,
         25702.94921875,
-        25682.80078125,
-        25681.150390625,
+        25683.44921875,
+        25680.0,
         25695.94921875,
         25709.849609375,
-        25707.80078125,
+        25707.55078125,
         25708.19921875,
         25726.400390625,
         25709.599609375,
-        25720.900390625,
+        25720.75,
         25740.599609375,
         25742.30078125,
         25741.5,
@@ -68,7 +68,7 @@
         25698.900390625
       ],
       "ok": true,
-      "updated_at": "2026-12-06T13:19:26.296198+00:00"
+      "updated_at": "2026-12-06T21:23:03.430515+00:00"
     },
     "sensex": {
       "price": 83796.94,
@@ -137,7 +137,7 @@
         83796.9375
       ],
       "ok": true,
-      "updated_at": "2026-12-06T13:19:26.366348+00:00"
+      "updated_at": "2026-12-06T21:23:03.541574+00:00"
     },
     "banknifty": {
       "price": 64118.75,
@@ -190,7 +190,7 @@
         64161.19921875,
         64089.30078125,
         64006.1484375,
-        63982.30078125,
+        63988.19921875,
         64031.80078125,
         64083.19921875,
         64101.05078125,
@@ -206,7 +206,7 @@
         64118.75
       ],
       "ok": true,
-      "updated_at": "2026-12-06T13:19:26.463823+00:00"
+      "updated_at": "2026-12-06T21:23:03.657779+00:00"
     },
     "vix": {
       "price": 15.06,
@@ -275,12 +275,12 @@
         15.0600004196167
       ],
       "ok": true,
-      "updated_at": "2026-12-06T13:19:26.533857+00:00"
+      "updated_at": "2026-12-06T21:23:03.765875+00:00"
     },
     "usdinr": {
-      "price": 92.98,
-      "change": 0.106,
-      "pct": 0.1141,
+      "price": 92.96,
+      "change": 0.086,
+      "pct": 0.0926,
       "closes": [
         92.93000030517578,
         92.93499755859375,
@@ -344,23 +344,23 @@
         92.95999908447266
       ],
       "ok": true,
-      "updated_at": "2026-12-06T13:19:26.624842+00:00"
+      "updated_at": "2026-12-06T21:23:03.917496+00:00"
     },
     "gold": {
       "price": 3783.3,
-      "change": 12.4,
-      "pct": 0.3288,
+      "change": 0.0,
+      "pct": 0.0,
       "closes": [],
       "ok": true,
-      "updated_at": "2026-12-06T13:19:26.687100+00:00"
+      "updated_at": "2026-12-06T21:23:04.027999+00:00"
     },
     "crude": {
       "price": 83.15,
-      "change": -1.21,
-      "pct": -1.4343,
+      "change": 0.0,
+      "pct": 0.0,
       "closes": [],
       "ok": true,
-      "updated_at": "2026-12-06T13:19:26.781495+00:00"
+      "updated_at": "2026-12-06T21:23:04.148461+00:00"
     },
     "us10y": {
       "price": 5.022,
@@ -429,13 +429,13 @@
         5.022000312805176
       ],
       "ok": true,
-      "updated_at": "2026-12-06T13:19:26.846383+00:00"
+      "updated_at": "2026-12-06T21:23:04.259252+00:00"
     }
   },
   "feeds": {
     "et": {
       "ok": true,
-      "updated_at": "2026-12-06T13:19:27.005584+00:00",
+      "updated_at": "2026-12-06T21:23:06.213783+00:00",
       "items": [
         {
           "title": "Bharti Airtel, Eternal among 8 largecap stocks Axis Securities sees rising up to 23%",
@@ -590,7 +590,7 @@
       ]
     },
     "mc": {
-      "ok": true,
+      "ok": false,
       "updated_at": "2026-12-06T13:19:27.163573+00:00",
       "items": [
         {
@@ -672,8 +672,28 @@
     },
     "lm": {
       "ok": true,
-      "updated_at": "2026-12-06T13:19:27.233263+00:00",
+      "updated_at": "2026-12-06T21:23:06.769515+00:00",
       "items": [
+        {
+          "title": "Gold Gains as Traders Mull Fed Rate Path After Weak Jobs Data",
+          "link": "https://www.livemint.com/market/gold-gains-as-traders-mull-fed-rate-path-after-weak-jobs-data-11796591450205.html",
+          "pubDate": "2026-12-07T02:40:49+05:30"
+        },
+        {
+          "title": "US markets week ahead: Federal Reserve rate decision, November inflation data, Broadcom results to drive Wall Street",
+          "link": "https://www.livemint.com/market/stock-market-news/us-markets-week-ahead-federal-reserve-rate-decision-november-inflation-data-broadcom-results-to-drive-wall-street-11796582618269.html",
+          "pubDate": "2026-12-07T00:28:03+05:30"
+        },
+        {
+          "title": "Stock market changes from December 7: Closing auction timings, derivatives trading and F&amp;O settlement explained",
+          "link": "https://www.livemint.com/market/stock-market-news/stock-market-changes-from-december-7-closing-auction-timings-derivatives-trading-and-f-o-settlement-explained-11796571856762.html",
+          "pubDate": "2026-12-06T21:50:19+05:30"
+        },
+        {
+          "title": "Emerging-Market Investors Are Getting Less Afraid of the Dollar",
+          "link": "https://www.livemint.com/market/emergingmarket-investors-are-getting-less-afraid-of-the-dollar-11796568344259.html",
+          "pubDate": "2026-12-06T20:15:43+05:30"
+        },
         {
           "title": "Top stocks to buy: Kkunal Parar of Choice Broking recommends three shares for next week | Target, stop loss",
           "link": "https://www.livemint.com/market/stock-market-news/top-stocks-to-buy-kkunal-parar-of-choice-broking-recommends-three-shares-for-next-week-target-stop-loss-11796557969947.html",
@@ -803,26 +823,6 @@
           "title": "Wall Street's big change from Dec 6! How will 23/5 trading work for 5 US exchanges? Check new market timings in India",
           "link": "https://www.livemint.com/market/stock-market-news/nasdaq-nyse-arca-and-more-5-us-stock-exchanges-to-trade-23-hours-a-day-from-dec-6-how-23-5-trading-will-work-11796453831848.html",
           "pubDate": "2026-12-05T13:24:08+05:30"
-        },
-        {
-          "title": "SEBI shares details of revised market framework: CAS, F&amp;O trading hours, expiry-day settlement; check start date",
-          "link": "https://www.livemint.com/market/stock-market-news/sebi-shares-detail-of-revised-market-framework-cas-f-o-trading-hours-expiry-day-settlement-check-implementation-11796450997777.html",
-          "pubDate": "2026-12-05T11:56:11+05:30"
-        },
-        {
-          "title": "IREDA board approves up to  ₹2,994 crore fundraising through QIP. What does it mean for PSU shares?",
-          "link": "https://www.livemint.com/market/stock-market-news/ireda-board-approves-up-to-rs-2-994-crore-fundraising-through-qip-what-does-it-mean-for-psu-shares-11796447353580.html",
-          "pubDate": "2026-12-05T11:14:42+05:30"
-        },
-        {
-          "title": "Gold price prediction: Why UBS forecast note cut 2026 target to  ₹1.27 lakh/10 gms but still bullish for long-term",
-          "link": "https://www.livemint.com/market/commodities/gold-price-prediction-ubs-cuts-2026-target-to-rs-1-27-lakh-10-gram-after-recent-fall-but-still-bullish-for-longterm-11796446363223.html",
-          "pubDate": "2026-12-05T10:37:53+05:30"
-        },
-        {
-          "title": "Berkshire’s stock after Buffett",
-          "link": "https://www.livemint.com/market/stock-market-news/berkshires-stock-after-buffett-11796445174550.html",
-          "pubDate": "2026-12-05T10:08:01+05:30"
         }
       ]
     },
@@ -984,7 +984,7 @@
     },
     "rbi": {
       "ok": true,
-      "updated_at": "2026-12-06T13:19:28.733786+00:00",
+      "updated_at": "2026-12-06T21:23:07.763665+00:00",
       "items": [
         {
           "title": "RBI invites public comments on the draft Framework for Issuance of Bonds by banks",

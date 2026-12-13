@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-13T02:17:07.159874+00:00",
+  "generated_at": "2026-12-13T16:15:50.960754+00:00",
   "indices": {
     "nifty50": {
       "price": 25921.8,
-      "change": 202.4,
-      "pct": 0.787,
+      "change": -41.5,
+      "pct": -0.1598,
       "closes": [
         25660.650390625,
-        25646.900390625,
+        25646.94921875,
         25639.0,
         25642.44921875,
         25671.099609375,
-        25691.0,
+        25689.849609375,
         25677.900390625,
-        25640.44921875,
+        25640.349609375,
         25665.349609375,
-        25647.599609375,
+        25647.400390625,
         25666.150390625,
         25659.80078125,
         25662.55078125,
         25697.44921875,
         25690.05078125,
-        25704.0,
+        25704.05078125,
         25690.900390625,
         25699.44921875,
         25702.650390625,
-        25690.94921875,
+        25690.75,
         25746.44921875,
-        25762.849609375,
+        25762.75,
         25776.44921875,
-        25790.849609375,
+        25790.900390625,
         25814.19921875,
         25819.0,
         25862.849609375,
@@ -37,14 +37,14 @@
         25866.599609375,
         25865.650390625,
         25876.55078125,
-        25873.80078125,
-        25870.5,
+        25873.650390625,
+        25870.349609375,
         25878.0,
         25885.5,
         25887.650390625,
         25890.900390625,
-        25887.75,
-        25873.94921875,
+        25887.55078125,
+        25873.80078125,
         25872.25,
         25896.599609375,
         25917.30078125,
@@ -53,13 +53,13 @@
         25935.400390625,
         25924.55078125,
         25911.650390625,
-        25886.44921875,
+        25886.5,
         25909.19921875,
         25906.5,
-        25938.349609375,
+        25938.599609375,
         25931.5,
-        25918.849609375,
-        25904.599609375,
+        25919.05078125,
+        25904.900390625,
         25910.94921875,
         25909.75,
         25929.099609375,
@@ -68,12 +68,12 @@
         25921.80078125
       ],
       "ok": true,
-      "updated_at": "2026-12-13T02:17:05.022684+00:00"
+      "updated_at": "2026-12-13T16:15:49.805203+00:00"
     },
     "sensex": {
       "price": 84605.19,
-      "change": 765.39,
-      "pct": 0.9129,
+      "change": 92.69,
+      "pct": 0.1097,
       "closes": [
         83669.03125,
         83626.3515625,
@@ -137,18 +137,18 @@
         84605.1875
       ],
       "ok": true,
-      "updated_at": "2026-12-13T02:17:05.078708+00:00"
+      "updated_at": "2026-12-13T16:15:49.876476+00:00"
     },
     "banknifty": {
       "price": 64552.9,
-      "change": 683.3,
-      "pct": 1.0698,
+      "change": 257.0,
+      "pct": 0.3997,
       "closes": [
         63585.1484375,
         63546.30078125,
         63554.3984375,
         63569.94921875,
-        63598.55078125,
+        63598.69921875,
         63608.19921875,
         63584.5,
         63514.1484375,
@@ -158,14 +158,14 @@
         63544.8984375,
         63561.6015625,
         63665.25,
-        63641.75,
+        63641.55078125,
         63655.55078125,
         63598.3515625,
         63645.1484375,
         63632.5,
         63632.55078125,
         63780.8984375,
-        63859.3984375,
+        63856.05078125,
         63865.0,
         63907.55078125,
         63987.94921875,
@@ -173,18 +173,18 @@
         64220.75,
         64202.05078125,
         64249.75,
-        64215.19921875,
+        64218.0,
         64256.94921875,
-        64274.75,
+        64273.25,
         64280.6484375,
         64311.8984375,
         64292.3984375,
-        64298.05078125,
+        64299.6484375,
         64343.3515625,
         64320.25,
         64274.75,
         64284.1015625,
-        64319.0,
+        64321.44921875,
         64440.30078125,
         64450.3984375,
         64496.1484375,
@@ -206,12 +206,12 @@
         64552.8984375
       ],
       "ok": true,
-      "updated_at": "2026-12-13T02:17:05.168916+00:00"
+      "updated_at": "2026-12-13T16:15:49.940044+00:00"
     },
     "vix": {
       "price": 14.845,
-      "change": 0.325,
-      "pct": 2.2383,
+      "change": 0.395,
+      "pct": 2.7336,
       "closes": [
         14.962499618530273,
         14.9375,
@@ -275,13 +275,14 @@
         14.845000267028809
       ],
       "ok": true,
-      "updated_at": "2026-12-13T02:17:05.229744+00:00"
+      "updated_at": "2026-12-13T16:15:49.990177+00:00"
     },
     "usdinr": {
       "price": 92.42,
       "change": -0.237,
       "pct": -0.2558,
       "closes": [
+        92.71749877929688,
         92.71749877929688,
         92.7300033569336,
         92.73999786376953,
@@ -340,149 +341,26 @@
         92.31800079345703,
         92.31800079345703,
         92.31800079345703,
-        92.31800079345703,
-        92.41999816894531
+        92.31800079345703
       ],
       "ok": true,
-      "updated_at": "2026-12-13T02:17:05.305683+00:00"
+      "updated_at": "2026-12-13T16:15:50.056225+00:00"
     },
     "gold": {
       "price": 3743.7,
       "change": -2.1,
       "pct": -0.0561,
-      "closes": [
-        3743.300048828125,
-        3741.699951171875,
-        3738.39990234375,
-        3736.39990234375,
-        3735.60009765625,
-        3735.800048828125,
-        3734.89990234375,
-        3732.199951171875,
-        3738.800048828125,
-        3737.699951171875,
-        3740.800048828125,
-        3741.800048828125,
-        3747.5,
-        3746.89990234375,
-        3744.300048828125,
-        3744.39990234375,
-        3743.699951171875,
-        3743.199951171875,
-        3747.10009765625,
-        3746.699951171875,
-        3748.39990234375,
-        3746.5,
-        3745.5,
-        3749.0,
-        3749.0,
-        3746.699951171875,
-        3745.0,
-        3742.800048828125,
-        3739.10009765625,
-        3744.300048828125,
-        3743.199951171875,
-        3739.199951171875,
-        3739.10009765625,
-        3743.10009765625,
-        3742.5,
-        3743.89990234375,
-        3741.800048828125,
-        3741.800048828125,
-        3740.0,
-        3741.89990234375,
-        3743.699951171875,
-        3742.39990234375,
-        3744.60009765625,
-        3743.10009765625,
-        3742.800048828125,
-        3743.60009765625,
-        3741.800048828125,
-        3742.89990234375,
-        3744.0,
-        3746.699951171875,
-        3748.39990234375,
-        3749.0,
-        3748.60009765625,
-        3748.800048828125,
-        3750.800048828125,
-        3751.39990234375,
-        3751.800048828125,
-        3753.0,
-        3752.199951171875,
-        3743.699951171875
-      ],
+      "closes": [],
       "ok": true,
-      "updated_at": "2026-12-13T02:17:05.315351+00:00"
+      "updated_at": "2026-12-13T16:15:50.104533+00:00"
     },
     "crude": {
       "price": 77.2,
       "change": -4.71,
       "pct": -5.7502,
-      "closes": [
-        77.12999725341797,
-        77.08000183105469,
-        77.16000366210938,
-        77.0999984741211,
-        77.12999725341797,
-        77.12000274658203,
-        77.08999633789062,
-        77.05000305175781,
-        77.12000274658203,
-        77.25,
-        77.37999725341797,
-        77.23999786376953,
-        77.25,
-        77.16000366210938,
-        77.18000030517578,
-        77.16000366210938,
-        77.05999755859375,
-        77.19000244140625,
-        77.2300033569336,
-        77.16000366210938,
-        77.19000244140625,
-        77.30000305175781,
-        77.30000305175781,
-        77.45999908447266,
-        77.55000305175781,
-        77.2300033569336,
-        77.26000213623047,
-        77.19000244140625,
-        77.19999694824219,
-        77.25,
-        77.05999755859375,
-        76.9800033569336,
-        77.08000183105469,
-        77.08999633789062,
-        77.05999755859375,
-        77.05999755859375,
-        77.0,
-        76.9800033569336,
-        76.91999816894531,
-        76.91000366210938,
-        76.80999755859375,
-        76.8499984741211,
-        76.94999694824219,
-        76.97000122070312,
-        77.13999938964844,
-        77.06999969482422,
-        77.08999633789062,
-        77.01000213623047,
-        77.08999633789062,
-        77.05000305175781,
-        77.0199966430664,
-        76.9800033569336,
-        76.9800033569336,
-        76.94000244140625,
-        76.97000122070312,
-        76.93000030517578,
-        76.93000030517578,
-        76.91999816894531,
-        76.97000122070312,
-        77.19999694824219
-      ],
+      "closes": [],
       "ok": true,
-      "updated_at": "2026-12-13T02:17:05.377963+00:00"
+      "updated_at": "2026-12-13T16:15:50.152057+00:00"
     },
     "us10y": {
       "price": 4.883,
@@ -551,43 +429,53 @@
         4.883000373840332
       ],
       "ok": true,
-      "updated_at": "2026-12-13T02:17:05.432487+00:00"
+      "updated_at": "2026-12-13T16:15:50.203092+00:00"
     }
   },
   "feeds": {
     "et": {
       "ok": true,
-      "updated_at": "2026-12-13T02:17:05.495069+00:00",
+      "updated_at": "2026-12-13T16:15:50.351819+00:00",
       "items": [
         {
-          "title": "Marriott invests Rs 50 crore in Oyo parent PRISM’s IPO: Sources",
-          "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/marriott-invests-rs-50-crore-in-oyo-parent-prisms-ipo-sources/articleshow/136678565.cms",
-          "pubDate": "2026-12-12T16:24:49+05:30"
+          "title": "Up to 99% CAGR in 5 years. Here are the market's 10 fastest wealth creators from 2021-2026",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-99-cagr-in-5-years-here-are-the-markets-10-fastest-wealth-creators-from-2021-2026/slideshow/136695733.cms",
+          "pubDate": "2026-12-13T11:52:35+05:30"
         },
         {
-          "title": "Concurrent Gainers: 7 stocks that gain for 5 days in a row",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-7-stocks-that-gain-for-5-days-in-a-row/consistent-gainers/slideshow/136676617.cms",
-          "pubDate": "2026-12-12T14:25:17+05:30"
+          "title": "IPO Calendar: Carlsberg, Svatantra Microfin to lead Rs 5,000 crore-plus fundraising week",
+          "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-calendar-carlsberg-svatantra-microfin-to-lead-rs-5000-crore-plus-fundraising-week/articleshow/136695430.cms",
+          "pubDate": "2026-12-13T11:51:15+05:30"
         },
         {
-          "title": "Eternal, RIL and Infosys among 10 stocks owned by 600 mutual funds in November",
-          "link": "https://economictimes.indiatimes.com/mf/analysis/eternal-ril-and-infosys-among-10-stocks-owned-by-600-mutual-funds-in-november/most-owned-stocks-by-mutual-funds/slideshow/136676385.cms",
-          "pubDate": "2026-12-12T14:15:27+05:30"
+          "title": "New fund offers: 5 mutual funds and 1 SIF will open for subscription this week. Check dates and key details",
+          "link": "https://economictimes.indiatimes.com/mf/analysis/new-fund-offers-5-mutual-funds-and-1-sif-will-open-for-subscription-this-week-check-dates-and-key-detailsme/slideshow/136695423.cms",
+          "pubDate": "2026-12-13T11:36:04+05:30"
         },
         {
-          "title": "Gold, Bitcoin, Nvidia &amp; more: What Jefferies’ Chris Wood said in his latest GREED &amp; fear report",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/gold-bitcoin-nvidia-amp-more-what-jefferies-chris-wood-said-in-his-latest-greed-amp-fear-report/market-outlook/slideshow/136676067.cms",
-          "pubDate": "2026-12-12T13:52:02+05:30"
+          "title": "MSEDCL IPO may usher in new phase for state-owned power utilities in capital markets: Experts",
+          "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/msedcl-ipo-may-usher-in-new-phase-for-state-owned-power-utilities-in-capital-markets-experts/articleshow/136695207.cms",
+          "pubDate": "2026-12-13T11:34:56+05:30"
         },
         {
-          "title": "Radico Khaitan, Tilaknagar Industries: Why Motilal Oswal sees further upside in liquor stocks",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/radico-khaitan-tilaknagar-industries-why-motilal-oswal-sees-further-upside-in-liquor-stocks/articleshow/136675325.cms",
-          "pubDate": "2026-12-12T13:27:02+05:30"
+          "title": "India's 10-year G-sec yield may ease to 7.1% by December-end, 6.75-7% by March 2027: SBI",
+          "link": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-g-sec-yield-may-ease-to-7-1-by-december-end-6-75-7-by-march-2027-sbi/articleshow/136695013.cms",
+          "pubDate": "2026-12-13T11:31:25+05:30"
         },
         {
-          "title": "Oyo parent PRISM’s IPO attracts bids worth over Rs 800 crore on Day 1; employee portion subscribed 3.06 times",
-          "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/oyo-parent-prisms-ipo-attracts-bids-worth-over-rs-800-crore-on-day-1-employee-portion-subscribed-3-06-times/articleshow/136673179.cms",
-          "pubDate": "2026-12-12T11:00:56+05:30"
+          "title": "India's 10-year G-sec yield may ease to 7.1% by December-end, 6.75-7% by March 2027: SBI",
+          "link": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-g-sec-yield-may-ease-to-7-1-by-december-end-6-75-7-by-march-2027-sbi/articleshow/136695013.cms",
+          "pubDate": "2026-12-13T11:31:25+05:30"
+        },
+        {
+          "title": "FII sell Rs 1,500 crore worth of Indian shares last week. Will falling oil prices offer a year-end reprieve?",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/fii-sell-rs-1500-crore-worth-of-indian-shares-last-week-will-falling-oil-prices-offer-a-year-end-reprieve/articleshow/136694678.cms",
+          "pubDate": "2026-12-13T10:59:34+05:30"
+        },
+        {
+          "title": "Can Sensex, Nifty close 2026 on a strong note? 4 big factors that can steer D-Street this week",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/can-sensex-nifty-close-2026-on-a-strong-note-4-big-factors-that-can-steer-d-street-this-week/articleshow/136693793.cms",
+          "pubDate": "2026-12-13T09:51:36+05:30"
         },
         {
           "title": "IPO Calendar: Issues worth Rs 3,300 crore lined up this week; Mahanadi Coalfields set for listing",
@@ -618,16 +506,6 @@
           "title": "ET Wealth Expo: How should investors deploy Rs 10 lakh over next 10 years? Prateek Agrawal of Motilal Oswal AMC explains",
           "link": "https://economictimes.indiatimes.com/mf/mf-news/et-wealth-expo-how-should-investors-deploy-rs-10-lakh-over-next-10-years-prateek-agrawal-of-motilal-oswal-amc-explains/articleshow/135420964.cms",
           "pubDate": "2026-11-01T13:04:54+05:30"
-        },
-        {
-          "title": "Can Nifty, Sensex extend gains after rallying up to 2% last week? 4 factors to watch on Monday",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/can-nifty-sensex-extend-gains-after-rallying-up-to-2-last-week-4-factors-to-watch-on-monday/articleshow/135419919.cms",
-          "pubDate": "2026-11-01T12:07:22+05:30"
-        },
-        {
-          "title": "ITC Q2 Results Preview: Profit seen falling nearly 30% YoY as cigarette tax hikes bite",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/earnings/itc-q2-results-preview-profit-seen-falling-nearly-30-yoy-as-cigarette-tax-hikes-bite/articleshow/135419165.cms",
-          "pubDate": "2026-11-01T11:27:43+05:30"
         },
         {
           "title": "Nepal rescuers continue search for missing as identification of dead remains challenge",
@@ -713,7 +591,7 @@
     },
     "mc": {
       "ok": true,
-      "updated_at": "2026-12-13T02:17:05.949674+00:00",
+      "updated_at": "2026-12-13T16:15:50.675847+00:00",
       "items": [
         {
           "title": "Buy HDFC Bank; target of Rs 1,850: ICICI Securities",
@@ -794,8 +672,118 @@
     },
     "lm": {
       "ok": true,
-      "updated_at": "2026-12-13T02:17:06.035034+00:00",
+      "updated_at": "2026-12-13T16:15:50.795884+00:00",
       "items": [
+        {
+          "title": "IPO rush next week: Carlsberg India, Svatantra Microfin among 8 companies launching public issues",
+          "link": "https://www.livemint.com/market/ipo-rush-next-week-carlsberg-india-svatantra-microfin-among-8-companies-launching-public-issues-11797175144297.html",
+          "pubDate": "2026-12-13T21:36:28+05:30"
+        },
+        {
+          "title": "Emerging-Market Rally Has Room to Run, Wall Street Banks Say",
+          "link": "https://www.livemint.com/market/emergingmarket-rally-has-room-to-run-wall-street-banks-say-11797169323634.html",
+          "pubDate": "2026-12-13T19:12:03+05:30"
+        },
+        {
+          "title": "Nifty 50 hovers at 26,000: Can the benchmark reclaim its record high next week? Key resistance and support levels",
+          "link": "https://www.livemint.com/market/stock-market-news/nifty-50-hovers-at-26-000-can-the-benchmark-reclaim-its-record-high-next-week-key-resistance-and-support-levels-11797168538312.html",
+          "pubDate": "2026-12-13T19:06:08+05:30"
+        },
+        {
+          "title": "Indian stocks eye 12th consecutive annual gain in 2027 as $814 billion rally revives market optimism",
+          "link": "https://www.livemint.com/market/stock-market-news/indian-stocks-eye-12th-consecutive-annual-gain-in-2027-as-814-billion-rally-revives-market-optimism-11797164144594.html",
+          "pubDate": "2026-12-13T18:38:06+05:30"
+        },
+        {
+          "title": "India-Canada massive US $50 bn trade deal: Jewellery, pharma among 6 sectors to benefit most | List, top stocks to watch",
+          "link": "https://www.livemint.com/market/stock-market-news/indiacanada-massive-us-50-bn-trade-deal-jewellery-pharma-among-6-sectors-to-benefit-most-list-top-stocks-to-watch-11797165236028.html",
+          "pubDate": "2026-12-13T18:14:21+05:30"
+        },
+        {
+          "title": "PSU stock to buy: ICICI Securities sees 27 upside potential in this energy stock - Do you own it? Check target price",
+          "link": "https://www.livemint.com/market/stock-market-news/psu-stock-to-buy-icici-securities-sees-27-upside-potential-in-this-energy-stock-do-you-own-it-check-target-price-11797164951639.html",
+          "pubDate": "2026-12-13T18:02:26+05:30"
+        },
+        {
+          "title": "Nifty 50 vs Nikkei 225: Can Indian stock market replicate Japan's 12-year winning streak and deliver sustained gains?",
+          "link": "https://www.livemint.com/market/stock-market-news/nifty-50-vs-nikkei-225-can-indian-stock-market-replicate-japans-12-year-winning-streak-and-deliver-sustained-gains-11797160482989.html",
+          "pubDate": "2026-12-13T17:32:35+05:30"
+        },
+        {
+          "title": "Tata Group stock: No return in 3 years, still LIC raises stake by 2%; should you buy shares? What market experts say",
+          "link": "https://www.livemint.com/market/stock-market-news/tata-group-stock-no-return-in-3-years-still-lic-raises-stake-by-2-should-you-buy-shares-what-market-experts-say-11797162624139.html",
+          "pubDate": "2026-12-13T17:30:06+05:30"
+        },
+        {
+          "title": "Stock pick of the week: Missed Belrise Industries' 46% rally? SBI Securities sees 15% more upside - Should you buy now?",
+          "link": "https://www.livemint.com/market/stock-market-news/stock-pick-of-the-week-missed-belrise-industries-45-rally-sbi-securities-sees-15-more-upside-should-you-buy-now-11797158766333.html",
+          "pubDate": "2026-12-13T17:22:26+05:30"
+        },
+        {
+          "title": "Why  ₹3,000 crore IPO-bound Muthoot FinCorp is focusing on customer acquisition; DHRP already filed",
+          "link": "https://www.livemint.com/market/ipo/why-rs-3-000-crore-ipo-bound-muthoot-fincorp-is-focusing-on-customer-acquisition-dhrp-already-filed-11797160072576.html",
+          "pubDate": "2026-12-13T16:42:50+05:30"
+        },
+        {
+          "title": "₹122 lakh crore wealth created over 2021-26! HDFC Bank, TCS, Nestle — Check top 10 most attractive stocks for investors",
+          "link": "https://www.livemint.com/market/stock-market-news/wealth-creation-122-lakh-crore-2021-26-hdfc-bank-tcs-nestle-check-top-10-most-attractive-stocks-investors-motilal-oswal-11797155682994.html",
+          "pubDate": "2026-12-13T16:35:00+05:30"
+        },
+        {
+          "title": "PNB Housing Finance shares rally 25% in one year- Motilal Oswal sees another 34% upside - Should you buy? Target price",
+          "link": "https://www.livemint.com/market/stock-market-news/pnb-housing-finance-shares-rally-25-in-one-year-motilal-oswal-sees-another-34-upside-should-you-buy-target-price-11797157250750.html",
+          "pubDate": "2026-12-13T15:54:53+05:30"
+        },
+        {
+          "title": "Sugar stocks in focus: India extends duty-free imports; should investors watch Balrampur Chini, EID Parry on Monday?",
+          "link": "https://www.livemint.com/market/stock-market-news/sugar-stocks-in-focus-india-extends-duty-free-imports-should-investors-watch-balrampur-chini-eid-parry-on-monday-11797155929468.html",
+          "pubDate": "2026-12-13T15:42:17+05:30"
+        },
+        {
+          "title": "Bought gold at its peak in 2026? History shows how long you may have to wait for gold prices to reclaim record highs",
+          "link": "https://www.livemint.com/market/commodities/bought-gold-at-its-peak-in-2026-history-shows-how-long-you-may-have-to-wait-for-gold-prices-to-reclaim-record-highs-11797154867681.html",
+          "pubDate": "2026-12-13T15:20:44+05:30"
+        },
+        {
+          "title": "Electromech's data-centre bet faces a test as it prepares for IPO",
+          "link": "https://www.livemint.com/market/ipo/electromech-infraprojects-ipo-data-centre-bet-11797135784728.html",
+          "pubDate": "2026-12-13T15:13:33+05:30"
+        },
+        {
+          "title": "Europe’s Turbulent Week in Power Markets Is a Warning for Winter",
+          "link": "https://www.livemint.com/market/europes-turbulent-week-in-power-markets-is-a-warning-for-winter-11797151564345.html",
+          "pubDate": "2026-12-13T14:16:04+05:30"
+        },
+        {
+          "title": "Rising dollar, 5% US bond yields challenge FPI flows: Can India's earnings growth keep foreign investors interested?",
+          "link": "https://www.livemint.com/market/stock-market-news/rising-dollar-5-us-bond-yields-challenge-fpi-flows-can-indias-earnings-growth-keep-foreign-investors-interested-11797147058380.html",
+          "pubDate": "2026-12-13T14:09:37+05:30"
+        },
+        {
+          "title": "REC vs PFC vs NMDC: Which PSU dividend stock has delivered the biggest yield jump?",
+          "link": "https://www.livemint.com/market/stock-market-news/rec-vs-pfc-vs-nmdc-which-psu-dividend-stock-has-delivered-the-biggest-yield-jump-11797150739113.html",
+          "pubDate": "2026-12-13T14:06:55+05:30"
+        },
+        {
+          "title": "Bonus shares bonanza: Ranbir Kapoor's Ramayana producer to give extra shares - 100% return in 3 years - Do you own it?",
+          "link": "https://www.livemint.com/market/stock-market-news/bonus-shares-bonanza-ranbir-kapoors-ramayana-producer-to-give-extra-shares-100-return-in-3-years-do-you-own-it-11797144555948.html",
+          "pubDate": "2026-12-13T13:03:03+05:30"
+        },
+        {
+          "title": "Nifty 50 to hit 29,000? Macquarie flags two key drivers; bullish on banks, autos and power stocks",
+          "link": "https://www.livemint.com/market/stock-market-news/nifty-50-to-hit-29-000-macquarie-flags-two-key-drivers-bullish-on-banks-autos-and-power-stocks-11797145888223.html",
+          "pubDate": "2026-12-13T12:55:47+05:30"
+        },
+        {
+          "title": "Carlsberg India IPO timeline: Tuborg maker gears up for D-Street debut next week - Check key dates, OFS, valuation",
+          "link": "https://www.livemint.com/market/ipo/carlsberg-india-ipo-timeline-revealed-tuborg-maker-gears-up-for-d-street-debut-next-week-check-key-dates-ofs-details-11797138479210.html",
+          "pubDate": "2026-12-13T11:27:35+05:30"
+        },
+        {
+          "title": "Gold crashes 29% from 2026 peak of  ₹1.8 lakh to  ₹1.27 lakh: Is worst behind or will 2027 bring a golden comeback?",
+          "link": "https://www.livemint.com/market/commodities/gold-crashes-29-from-2026-peak-of-rs-1-8-lakh-to-rs-1-27-lakh-is-worst-behind-or-will-2027-bring-a-golden-comeback-11797088751453.html",
+          "pubDate": "2026-12-13T10:12:20+05:30"
+        },
         {
           "title": "AI Boom’s Biggest Leveraged ETF Bet Ends in Crash and Reckoning",
           "link": "https://www.livemint.com/market/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning-11797121420512.html",
@@ -835,123 +823,53 @@
           "title": "After 58% wealth erosion in 2026 YTD: BofA Securities downgrades PI Industries | Check share price target, rationale",
           "link": "https://www.livemint.com/market/stock-market-news/after-58-wealth-erosion-in-2026-ytd-bofa-securities-downgrades-pi-industries-check-share-price-target-rationale-11797065692369.html",
           "pubDate": "2026-12-12T15:40:04+05:30"
-        },
-        {
-          "title": "Airtel, SBI, ICICI Bank, L&amp;T to Sun Pharma: 10 stocks that turned into biggest wealth creators over five years",
-          "link": "https://www.livemint.com/market/stock-market-news/airtel-sbi-icici-bank-l-t-to-sun-pharma-10-stocks-that-turned-into-biggest-wealth-creators-over-five-years-11797067185531.html",
-          "pubDate": "2026-12-12T15:16:42+05:30"
-        },
-        {
-          "title": "Stocks to buy: Sudarshan Chemical, ITC Hotels, SBI, more - ICICI Direct picks 9 shares with up to 27% potential gains",
-          "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-sudarshan-chemical-itc-hotels-sbi-more-icici-direct-picks-9-shares-with-up-to-27-potential-gains-11797063159094.html",
-          "pubDate": "2026-12-12T14:01:00+05:30"
-        },
-        {
-          "title": "Dividend growth streak: Six stocks that raised DPS for 3 years in row - ITC, Wipro, NMDC, PFC to CyberTech",
-          "link": "https://www.livemint.com/market/stock-market-news/dividend-growth-streak-six-stocks-that-raised-dps-for-3-years-in-row-itc-wipro-nmdc-pfc-to-cybertech-11797060527611.html",
-          "pubDate": "2026-12-12T13:38:57+05:30"
-        },
-        {
-          "title": "Bitcoin down for second straight day, at $47,511 — Key things to watch for amid AI and security concerns",
-          "link": "https://www.livemint.com/market/cryptocurrency/bitcoin-down-for-second-straight-day-at-47-511-key-things-to-watch-for-amid-ai-and-security-concerns-11797052486575.html",
-          "pubDate": "2026-12-12T12:35:07+05:30"
-        },
-        {
-          "title": "Big Vedanta Group restructuring! Vedanta Iron and Steel approves merger of 3 subsidiaries: 10 key things to know",
-          "link": "https://www.livemint.com/market/stock-market-news/big-vedanta-group-restructuring-vedanta-iron-and-steel-approves-merger-of-3-subsidiaries-10-key-things-to-know-11797056541265.html",
-          "pubDate": "2026-12-12T12:26:37+05:30"
-        },
-        {
-          "title": "GAIL Dividend 2026: Up 16% in 3 months, Maharatna PSU stock to consider payout on 16 December | Check record date, yield",
-          "link": "https://www.livemint.com/market/stock-market-news/gail-dividend-2026-up-16-in-3-months-maharatna-psu-stock-to-consider-payout-on-16-december-check-record-date-yield-11797052375828.html",
-          "pubDate": "2026-12-12T11:34:52+05:30"
-        },
-        {
-          "title": "Gold, silver rates today, 12 December 2026: MCX gold falls 2%, silver tanks 5% this week - Where are prices headed?",
-          "link": "https://www.livemint.com/market/commodities/gold-silver-rates-today-12-december-2026-mcx-gold-falls-2-silver-tanks-5-this-week-where-are-prices-headed-11797051830263.html",
-          "pubDate": "2026-12-12T10:51:03+05:30"
-        },
-        {
-          "title": "Upcoming Bonus issue and reverse stock split record dates next week Dec 14-18 - Shreeji Global and Mittal Lifestyle",
-          "link": "https://www.livemint.com/market/stock-market-news/upcoming-bonus-issue-and-reverse-stock-split-record-dates-next-week-dec-14-18-shreeji-global-and-mittal-lifestyle-11797047874651.html",
-          "pubDate": "2026-12-12T10:24:30+05:30"
-        },
-        {
-          "title": "Greed and Fear Report: Chris Wood of Jefferies prefers gold over Bitcoin, sees yellow metal bottoming out soon",
-          "link": "https://www.livemint.com/market/commodities/greed-and-fear-report-chris-wood-of-jefferies-prefers-gold-over-bitcoin-sees-yellow-metal-bottoming-out-soon-11797048868665.html",
-          "pubDate": "2026-12-12T10:00:05+05:30"
-        },
-        {
-          "title": "Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle",
-          "link": "https://www.livemint.com/market/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle-11797048704874.html",
-          "pubDate": "2026-12-12T09:41:44+05:30"
-        },
-        {
-          "title": "Best 3 stocks to buy: Sumeet Bagadia recommends Asian Paints, Eicher Motors, Bajaj Finance shares | Target, stop-loss",
-          "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-sumeet-bagadia-recommends-asian-paints-eicher-motors-bajaj-finance-shares-target-stoploss-11797045329045.html",
-          "pubDate": "2026-12-12T09:19:48+05:30"
-        },
-        {
-          "title": "Pros and cons of investing in Afcons Infrastructure",
-          "link": "https://www.livemint.com/market/stock-market-news/pros-and-cons-of-investing-in-afcons-infrastructure-11796986985739.html",
-          "pubDate": "2026-12-12T07:01:00+05:30"
-        },
-        {
-          "title": "Best 3 stocks to buy under  ₹200: Mehul Kothari of Anand Rathi recommends IGL, Bank of Maharashtra, Tata Steel shares",
-          "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-under-rs-200-mehul-kothari-of-anand-rathi-recommends-igl-bank-of-maharashtra-tata-steel-shares-11797006717401.html",
-          "pubDate": "2026-12-12T06:30:59+05:30"
-        },
-        {
-          "title": "SEC to Overhaul Short Seller, Securities Lending Reporting",
-          "link": "https://www.livemint.com/market/sec-to-overhaul-short-seller-securities-lending-reporting-11797030926459.html",
-          "pubDate": "2026-12-12T04:45:26+05:30"
-        },
-        {
-          "title": "Scaramucci Says Bitcoin Rout May Deepen Into the Low $30,000s",
-          "link": "https://www.livemint.com/market/scaramucci-says-bitcoin-rout-may-deepen-into-the-low-30000s-11797026274759.html",
-          "pubDate": "2026-12-12T03:27:54+05:30"
-        },
-        {
-          "title": "Gold rebounds as dollar, Treasury yields retreat; on track for weekly loss",
-          "link": "https://www.livemint.com/market/gold-rebounds-as-dollar-treasury-yields-retreat-on-track-for-weekly-loss-11797016326431.html",
-          "pubDate": "2026-12-12T00:42:06+05:30"
-        },
-        {
-          "title": "Wheat sinks to contract lows on fund selling, corn and soy also down",
-          "link": "https://www.livemint.com/market/wheat-sinks-to-contract-lows-on-fund-selling-corn-and-soy-also-down-11797014101552.html",
-          "pubDate": "2026-12-12T00:05:01+05:30"
-        },
-        {
-          "title": "IRFC gets its Maharatna crown! Railway PSU secures coveted status in record time; stock in focus on Monday",
-          "link": "https://www.livemint.com/market/stock-market-news/irfc-gets-its-maharatna-crown-railway-psu-secures-coveted-status-in-record-time-stock-in-focus-on-monday-11797002644755.html",
-          "pubDate": "2026-12-11T21:11:02+05:30"
-        },
-        {
-          "title": "Nifty fails to hold 26,000 again, but analysts still see a record high if 25,475 holds",
-          "link": "https://www.livemint.com/market/nifty-50-support-resistance-levels-axis-direct-outlook-11796984608519.html",
-          "pubDate": "2026-12-11T20:39:56+05:30"
-        },
-        {
-          "title": "IPO jackpots of 2026: 5 stocks that delivered up to 465% returns — Indo-MIM, Accretion Nutraveda to Devson Catalyst",
-          "link": "https://www.livemint.com/market/stock-market-news/ipo-jackpots-of-2026-5-ipos-that-rewarded-investors-with-465-return-indo-mim-accretion-nutraveda-to-devson-catalyst-11796998220812.html",
-          "pubDate": "2026-12-11T20:39:52+05:30"
-        },
-        {
-          "title": "Nifty prediction for Monday, next week: Breakout above 26,000 or consolidation? Support, resistance, RSI",
-          "link": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-monday-next-week-breakout-above-26-000-or-consolidation-support-resistance-rsi-11797000278487.html",
-          "pubDate": "2026-12-11T20:24:03+05:30"
-        },
-        {
-          "title": "Pulse of the Street: Nifty defies global sell-off to gain 1% this week but struggles to cross 26,000",
-          "link": "https://www.livemint.com/market/stock-market-news/pulse-of-the-street-nifty-global-selloff-it-stocks-ai-spending-sticky-inflation-fresh-listings-range-bound-11796992685615.html",
-          "pubDate": "2026-12-11T19:58:24+05:30"
         }
       ]
     },
     "bs": {
       "ok": true,
-      "updated_at": "2026-12-13T02:17:06.164618+00:00",
+      "updated_at": "2026-12-13T16:15:50.917741+00:00",
       "items": [
+        {
+          "title": "Gold, silver may stay volatile ahead of US inflation data, Fed guidance",
+          "link": "https://www.business-standard.com/markets/news/gold-silver-may-stay-volatile-ahead-of-us-inflation-data-fed-guidance-126121300715_1.html",
+          "pubDate": "2026-12-13T19:44:10+05:30"
+        },
+        {
+          "title": "Eight IPOs, including Carlsberg, Svatantra Microfin, to open next week",
+          "link": "https://www.business-standard.com/markets/ipo/eight-ipos-including-carlsberg-svatantra-microfin-to-open-next-week-126121300415_1.html",
+          "pubDate": "2026-12-13T15:21:16+05:30"
+        },
+        {
+          "title": "CPI, WPI inflation, crude oil prices, FII flows to guide markets this week",
+          "link": "https://www.business-standard.com/markets/news/cpi-wpi-inflation-crude-oil-prices-fii-flows-to-guide-markets-this-week-126121300399_1.html",
+          "pubDate": "2026-12-13T14:48:40+05:30"
+        },
+        {
+          "title": "Oyo-parent PRISM to prioritise organic growth, debt cut over buyouts: CEO",
+          "link": "https://www.business-standard.com/markets/ipo/oyo-parent-prism-to-focus-on-organic-growth-debt-cut-over-buyouts-post-ipo-ritesh-agarwal-126121300223_1.html",
+          "pubDate": "2026-12-13T12:19:03+05:30"
+        },
+        {
+          "title": "MSEDCL's IPO could pave way for more state power utility listings: Experts",
+          "link": "https://www.business-standard.com/markets/ipo/msedcl-s-ipo-could-pave-way-for-more-state-power-utility-listings-experts-126121300233_1.html",
+          "pubDate": "2026-12-13T11:51:11+05:30"
+        },
+        {
+          "title": "India's $814 billion stock market comeback faces fresh tests in 2027",
+          "link": "https://www.business-standard.com/markets/news/india-s-814-billion-stock-market-comeback-faces-fresh-tests-in-2027-126121300194_1.html",
+          "pubDate": "2026-12-13T10:29:44+05:30"
+        },
+        {
+          "title": "Wall St week ahead: Investors look to tech earnings after bruising week",
+          "link": "https://www.business-standard.com/markets/news/wall-st-week-ahead-investors-look-to-tech-earnings-after-bruising-week-126121300190_1.html",
+          "pubDate": "2026-12-13T10:22:41+05:30"
+        },
+        {
+          "title": "Oil prices slump 6% to lowest since August on easing Iran war concerns",
+          "link": "https://www.business-standard.com/markets/commodities/oil-prices-slump-6-to-lowest-since-august-on-easing-iran-war-concerns-126121300144_1.html",
+          "pubDate": "2026-12-13T09:18:06+05:30"
+        },
         {
           "title": "RBI likely to hold rates, rupee may strengthen to 90-92: SBI Research",
           "link": "https://www.business-standard.com/finance/news/rbi-likely-to-hold-rates-rupee-may-strengthen-to-90-92-sbi-research-126121200456_1.html",
@@ -1061,101 +979,61 @@
           "title": "One Mobikwik Solutions share price zooms 12% on heavy volume",
           "link": "https://www.business-standard.com/markets/news/one-mobikwik-solutions-share-price-zooms-12-on-heavy-volume-126121100256_1.html",
           "pubDate": "2026-12-11T10:35:31+05:30"
-        },
-        {
-          "title": "Quiet debut: Integris Medtech shares list at 1% premium over IPO price",
-          "link": "https://www.business-standard.com/markets/news/quiet-debut-integris-medtech-shares-list-at-1-premium-over-ipo-price-126121100222_1.html",
-          "pubDate": "2026-12-11T10:14:48+05:30"
-        },
-        {
-          "title": "NSE share price extends rally, gains 2%; up 52% from October low",
-          "link": "https://www.business-standard.com/markets/news/nse-share-price-extends-rally-gains-2-up-52-from-october-low-126121000723_1.html",
-          "pubDate": "2026-12-11T10:13:42+05:30"
-        },
-        {
-          "title": "Travelstack Tech shares list on tepid note, down 0.6% vs IPO price",
-          "link": "https://www.business-standard.com/markets/news/travelstack-tech-shares-list-on-tepid-note-down-0-6-vs-ipo-price-126121100217_1.html",
-          "pubDate": "2026-12-11T10:07:44+05:30"
-        },
-        {
-          "title": "TMC Transformers shares list at over 9% premium over IPO price",
-          "link": "https://www.business-standard.com/markets/news/tmc-transformers-shares-list-at-over-9-premium-over-ipo-price-126121100204_1.html",
-          "pubDate": "2026-12-11T10:03:35+05:30"
-        },
-        {
-          "title": "Carborundum Universal surges 13%; what's driving Murugappa Group stock?",
-          "link": "https://www.business-standard.com/markets/news/carborundum-universal-surges-13-what-s-driving-murugappa-group-stock-126121100181_1.html",
-          "pubDate": "2026-12-11T09:55:07+05:30"
-        },
-        {
-          "title": "Advent-backed Svatantra Microfin sets ₹104-110 price band for ₹2,115 cr IPO",
-          "link": "https://www.business-standard.com/markets/ipo/advent-backed-svatantra-microfin-sets-104-110-price-band-for-2-115-cr-ipo-126121100108_1.html",
-          "pubDate": "2026-12-11T08:59:13+05:30"
-        },
-        {
-          "title": "Stock Market Close: Sensex gains 765 pts, Nifty settles at 25,922; auto, bank shares shine",
-          "link": "https://www.business-standard.com/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html",
-          "pubDate": "2026-12-11T08:17:05+05:30"
-        },
-        {
-          "title": "Oil prices slump 5% to lowest level since August as Iran war risks ease",
-          "link": "https://www.business-standard.com/markets/commodities/oil-prices-fall-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-126121100092_1.html",
-          "pubDate": "2026-12-11T08:01:53+05:30"
         }
       ]
     },
     "rbi": {
       "ok": true,
-      "updated_at": "2026-12-13T02:17:07.159860+00:00",
+      "updated_at": "2026-12-13T16:15:50.960736+00:00",
       "items": [
         {
           "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 14, 2026",
-          "link": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64189",
+          "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64189",
           "pubDate": "2026-12-11T19:10:00+00:00"
         },
         {
           "title": "Auction of State Government Securities",
-          "link": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64188",
+          "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64188",
           "pubDate": "2026-12-11T18:40:00+00:00"
         },
         {
           "title": "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’",
-          "link": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
+          "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
           "pubDate": "2026-12-11T17:55:00+00:00"
         },
         {
           "title": "RBI cancels Certificate of Registration of 36 NBFCs",
-          "link": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64186",
+          "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64186",
           "pubDate": "2026-12-11T17:40:00+00:00"
         },
         {
           "title": "27 NBFCs surrender their Certificate of Registration to the RBI",
-          "link": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64185",
+          "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64185",
           "pubDate": "2026-12-11T17:40:00+00:00"
         },
         {
           "title": "Reserve Bank of India imposes monetary penalty on Globe Fincap Limited",
-          "link": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64184",
+          "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64184",
           "pubDate": "2026-12-11T17:35:00+00:00"
         },
         {
           "title": "Reserve Bank of India imposes monetary penalty on SRG Housing Finance Limited",
-          "link": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64183",
+          "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64183",
           "pubDate": "2026-12-11T17:35:00+00:00"
         },
         {
           "title": "Reserve Bank of India imposes monetary penalty on Consolidated Finvest and Holdings Limited",
-          "link": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64181",
+          "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64181",
           "pubDate": "2026-12-11T17:35:00+00:00"
         },
         {
           "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
-          "link": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64182",
+          "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64182",
           "pubDate": "2026-12-11T17:30:00+00:00"
         },
         {
           "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
-          "link": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64180",
+          "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64180",
           "pubDate": "2026-12-11T17:00:00+00:00"
         }
       ]

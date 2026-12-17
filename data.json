@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:09:04.907393+00:00",
+  "generated_at": "2026-12-17T22:45:39.266434+00:00",
   "indices": {
     "nifty50": {
       "price": 25660.25,
@@ -68,7 +68,7 @@
         25660.25
       ],
       "ok": true,
-      "updated_at": "2026-12-17T19:09:03.981255+00:00"
+      "updated_at": "2026-12-17T22:45:36.829928+00:00"
     },
     "sensex": {
       "price": 83527.41,
@@ -137,7 +137,7 @@
         83527.40625
       ],
       "ok": true,
-      "updated_at": "2026-12-17T19:09:04.080077+00:00"
+      "updated_at": "2026-12-17T22:45:36.971537+00:00"
     },
     "banknifty": {
       "price": 63579.75,
@@ -206,7 +206,7 @@
         63579.75
       ],
       "ok": true,
-      "updated_at": "2026-12-17T19:09:04.132690+00:00"
+      "updated_at": "2026-12-17T22:45:37.097438+00:00"
     },
     "vix": {
       "price": 14.163,
@@ -275,18 +275,13 @@
         14.162500381469727
       ],
       "ok": true,
-      "updated_at": "2026-12-17T19:09:04.191382+00:00"
+      "updated_at": "2026-12-17T22:45:37.259273+00:00"
     },
     "usdinr": {
       "price": 92.283,
       "change": 0.203,
       "pct": 0.2205,
       "closes": [
-        92.1875,
-        92.15799713134766,
-        92.18000030517578,
-        92.1500015258789,
-        92.1449966430664,
         92.12750244140625,
         92.13500213623047,
         92.12999725341797,
@@ -341,52 +336,21 @@
         92.28299713134766,
         92.28299713134766,
         92.28299713134766,
+        92.28299713134766,
+        92.29000091552734,
+        92.28299713134766,
+        92.28299713134766,
+        92.28299713134766,
         92.28299713134766
       ],
       "ok": true,
-      "updated_at": "2026-12-17T19:09:04.306721+00:00"
+      "updated_at": "2026-12-17T22:45:37.404079+00:00"
     },
     "gold": {
-      "price": 3728.6,
-      "change": 89.8,
-      "pct": 2.4678,
+      "price": 3714.2,
+      "change": 75.4,
+      "pct": 2.0721,
       "closes": [
-        3684.0,
-        3688.39990234375,
-        3690.199951171875,
-        3686.89990234375,
-        3685.199951171875,
-        3686.300048828125,
-        3692.89990234375,
-        3692.699951171875,
-        3694.300048828125,
-        3692.39990234375,
-        3686.89990234375,
-        3681.60009765625,
-        3687.199951171875,
-        3691.800048828125,
-        3693.10009765625,
-        3686.300048828125,
-        3689.39990234375,
-        3690.0,
-        3686.699951171875,
-        3690.199951171875,
-        3692.5,
-        3693.300048828125,
-        3690.5,
-        3691.300048828125,
-        3690.5,
-        3693.39990234375,
-        3697.199951171875,
-        3695.10009765625,
-        3694.39990234375,
-        3696.89990234375,
-        3697.10009765625,
-        3697.60009765625,
-        3696.39990234375,
-        3698.60009765625,
-        3699.39990234375,
-        3706.0,
         3706.699951171875,
         3707.39990234375,
         3712.800048828125,
@@ -410,52 +374,52 @@
         3726.60009765625,
         3728.300048828125,
         3728.699951171875,
-        3728.60009765625
+        3725.199951171875,
+        3725.0,
+        3730.5,
+        3729.699951171875,
+        3730.5,
+        3728.0,
+        3729.300048828125,
+        3731.89990234375,
+        3731.5,
+        3731.0,
+        3731.800048828125,
+        3733.699951171875,
+        3731.39990234375,
+        3728.10009765625,
+        3729.39990234375,
+        3728.10009765625,
+        3728.39990234375,
+        3728.39990234375,
+        3729.39990234375,
+        3731.800048828125,
+        3729.89990234375,
+        3725.699951171875,
+        3724.300048828125,
+        3724.699951171875,
+        3721.699951171875,
+        3720.39990234375,
+        3718.800048828125,
+        3720.0,
+        3720.10009765625,
+        3719.199951171875,
+        3716.300048828125,
+        3713.699951171875,
+        3713.300048828125,
+        3715.0,
+        3714.199951171875,
+        3714.199951171875,
+        3714.199951171875
       ],
       "ok": true,
-      "updated_at": "2026-12-17T19:09:04.390897+00:00"
+      "updated_at": "2026-12-17T22:45:37.609922+00:00"
     },
     "crude": {
-      "price": 80.61,
-      "change": 2.67,
-      "pct": 3.4257,
+      "price": 80.64,
+      "change": 2.7,
+      "pct": 3.4642,
       "closes": [
-        80.62999725341797,
-        80.52999877929688,
-        80.45999908447266,
-        80.41000366210938,
-        80.5,
-        80.4800033569336,
-        80.5999984741211,
-        80.58000183105469,
-        80.52999877929688,
-        80.4000015258789,
-        80.4000015258789,
-        80.37000274658203,
-        80.38999938964844,
-        80.54000091552734,
-        80.30000305175781,
-        80.30999755859375,
-        80.44999694824219,
-        80.47000122070312,
-        80.55999755859375,
-        80.58000183105469,
-        80.6500015258789,
-        80.58000183105469,
-        80.62999725341797,
-        80.77999877929688,
-        80.81999969482422,
-        80.83999633789062,
-        80.81999969482422,
-        80.83000183105469,
-        80.8499984741211,
-        81.12000274658203,
-        81.3499984741211,
-        81.16000366210938,
-        81.16999816894531,
-        81.08000183105469,
-        81.0,
-        81.04000091552734,
         81.05000305175781,
         80.91999816894531,
         81.02999877929688,
@@ -479,28 +443,52 @@
         80.56999969482422,
         80.69999694824219,
         80.63999938964844,
-        80.61000061035156
+        80.68000030517578,
+        80.70999908447266,
+        80.80999755859375,
+        80.75,
+        80.70999908447266,
+        80.9000015258789,
+        80.7300033569336,
+        80.66000366210938,
+        80.66000366210938,
+        80.62999725341797,
+        80.66000366210938,
+        80.6500015258789,
+        80.56999969482422,
+        80.63999938964844,
+        80.63999938964844,
+        80.6500015258789,
+        80.6500015258789,
+        80.63999938964844,
+        80.58000183105469,
+        80.58999633789062,
+        80.5999984741211,
+        80.55999755859375,
+        80.63999938964844,
+        80.61000061035156,
+        80.63999938964844,
+        80.69999694824219,
+        80.6500015258789,
+        80.62000274658203,
+        80.62000274658203,
+        80.63999938964844,
+        80.62999725341797,
+        80.58000183105469,
+        80.58999633789062,
+        80.56999969482422,
+        80.61000061035156,
+        80.63999938964844,
+        80.63999938964844
       ],
       "ok": true,
-      "updated_at": "2026-12-17T19:09:04.452478+00:00"
+      "updated_at": "2026-12-17T22:45:37.782747+00:00"
     },
     "us10y": {
-      "price": 4.979,
-      "change": 0.084,
-      "pct": 1.716,
+      "price": 4.971,
+      "change": 0.076,
+      "pct": 1.5526,
       "closes": [
-        4.950999736785889,
-        4.949000358581543,
-        4.949000358581543,
-        4.950999736785889,
-        4.950999736785889,
-        4.954999923706055,
-        4.954999923706055,
-        4.9670000076293945,
-        4.974999904632568,
-        4.974999904632568,
-        4.974999904632568,
-        4.974999904632568,
         4.979000091552734,
         4.974999904632568,
         4.974999904632568,
@@ -548,17 +536,39 @@
         4.9770002365112305,
         4.979000091552734,
         4.979000091552734,
-        4.979000091552734
+        4.9770002365112305,
+        4.974999904632568,
+        4.974999904632568,
+        4.974999904632568,
+        4.9770002365112305,
+        4.9770002365112305,
+        4.979000091552734,
+        4.979000091552734,
+        4.979000091552734,
+        4.974999904632568,
+        4.974999904632568,
+        4.9730000495910645,
+        4.970999717712402
       ],
       "ok": true,
-      "updated_at": "2026-12-17T19:09:04.521820+00:00"
+      "updated_at": "2026-12-17T22:45:37.970144+00:00"
     }
   },
   "feeds": {
     "et": {
       "ok": true,
-      "updated_at": "2026-12-17T19:09:04.612262+00:00",
+      "updated_at": "2026-12-17T22:45:38.177827+00:00",
       "items": [
+        {
+          "title": "'Triple Witching': Record $7.6 trillion options expiry puts Wall Street on alert as year end volatility looms",
+          "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/triple-witching-record-7-6-trillion-options-expiry-puts-wall-street-on-alert-as-year-end-volatility-looms/articleshow/136832012.cms",
+          "pubDate": "2026-12-18T00:50:36+05:30"
+        },
+        {
+          "title": "Fed’s Beth Hammack signals more rate hikes in 2027; Goolsbee flags AI spending",
+          "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/feds-beth-hammack-signals-more-rate-hikes-in-2027-as-inflation-risks-persist-goolsbee-flags-ai-spending/articleshow/136830391.cms",
+          "pubDate": "2026-12-17T23:36:57+05:30"
+        },
         {
           "title": "Zydus Lifesciences shares rally over 8% to hit 52-week high on Health Canada nod for Keytruda biosimilar review",
           "link": "https://economictimes.indiatimes.com/markets/stocks/news/zydus-lifesciences-shares-rally-over-8-to-hit-52-week-high-on-health-canada-nod-for-keytruda-biosimilar-review/articleshow/136815996.cms",
@@ -573,16 +583,6 @@
           "title": "Just Rs 6000 crore away: Can India's IPO market rake in record Rs 2 lakh crore before 2026 ends?",
           "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/just-rs-6000-crore-away-can-indias-ipo-market-rake-in-record-2-lakh-crore-before-2026-ends/articleshow/136812522.cms",
           "pubDate": "2026-12-17T12:35:04+05:30"
-        },
-        {
-          "title": "Swiggy shares drop 5%, tumble 47% in 2026. Time to catch this falling knife?",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/swiggy-shares-drop-5-tumble-47-in-2026-time-to-catch-this-falling-knife/articleshow/136811375.cms",
-          "pubDate": "2026-12-17T11:47:22+05:30"
-        },
-        {
-          "title": "Unichem Laboratories shares rally 13% after USFDA gives VAI classification to its Goa facility",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/unichem-laboratories-shares-rally-13-after-usfda-gives-vai-classification-to-its-goa-facility/articleshow/136811234.cms",
-          "pubDate": "2026-12-17T11:40:59+05:30"
         },
         {
           "title": "Mutual funds sold 72% of Nifty stocks but bought 57% of smallcaps: Is smart money looking beyond bluechips?",
@@ -794,8 +794,28 @@
     },
     "lm": {
       "ok": true,
-      "updated_at": "2026-12-17T19:09:04.779481+00:00",
+      "updated_at": "2026-12-17T22:45:38.658688+00:00",
       "items": [
+        {
+          "title": "US Treasuries Plunge as Haven Demand Wanes and Stocks Climb",
+          "link": "https://www.livemint.com/market/us-treasuries-plunge-as-haven-demand-wanes-and-stocks-climb-11797543024697.html",
+          "pubDate": "2026-12-18T03:00:24+05:30"
+        },
+        {
+          "title": "Stocks surge, Nasdaq jumps nearly 4% as tech rally heats up",
+          "link": "https://www.livemint.com/market/stocks-surge-nasdaq-jumps-nearly-4-as-tech-rally-heats-up-11797537541169.html",
+          "pubDate": "2026-12-18T01:29:00+05:30"
+        },
+        {
+          "title": "US yields rise as risk appetite returns",
+          "link": "https://www.livemint.com/market/us-yields-rise-as-risk-appetite-returns-11797537408014.html",
+          "pubDate": "2026-12-18T01:26:47+05:30"
+        },
+        {
+          "title": "Gold rises from two-week low as dollar eases, Fed outlook caps gains",
+          "link": "https://www.livemint.com/market/gold-rises-from-two-week-low-as-dollar-eases-fed-outlook-caps-gains-11797534571719.html",
+          "pubDate": "2026-12-18T00:39:31+05:30"
+        },
         {
           "title": "Paytm shares in focus: Allahabad HC stays  ₹704 crore GST demand against subsidiary; here's what investors should know",
           "link": "https://www.livemint.com/market/stock-market-news/paytm-shares-in-focus-allahabad-hc-stays-rs-704-crore-gst-demand-against-subsidiary-heres-what-investors-should-know-11797531126085.html",
@@ -925,32 +945,12 @@
           "title": "Reliance Industries stock falls 10% in a month; Will Venezuela oil deal revive investor interest? Buy?",
           "link": "https://www.livemint.com/market/stock-market-news/reliance-industries-stock-falls-10-in-a-month-will-venezuela-oil-deal-revive-investor-interest-buy-11797495643465.html",
           "pubDate": "2026-12-17T15:09:23+05:30"
-        },
-        {
-          "title": "Ixigo's Yatra bet: from booking trains to managing corporate travel",
-          "link": "https://www.livemint.com/market/mark-to-market/ixigo-yatra-acquisition-deal-value-strategic-benefits-11797492988375.html",
-          "pubDate": "2026-12-17T14:40:22+05:30"
-        },
-        {
-          "title": "Carlsberg India IPO: what’s actually brewing for investors",
-          "link": "https://www.livemint.com/market/ipo/carlsberg-india-ipo-stock-market-investors-beer-market-india-alcohol-industry-11797492923697.html",
-          "pubDate": "2026-12-17T14:39:49+05:30"
-        },
-        {
-          "title": "Anjali LabTech IPO: Can its lucrative machine business offset the risks of making diamonds?",
-          "link": "https://www.livemint.com/market/stock-market-news/anjali-labtech-ipo-lgd-machinery-business-growth-risks-11797479611319.html",
-          "pubDate": "2026-12-17T14:32:05+05:30"
-        },
-        {
-          "title": "Stocks to buy for short term: Nestle, Prestige, Star Health - Kotak Neo suggests 3 shares | Check targets, stop loss",
-          "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-for-short-term-nestle-prestige-star-health-kotak-neo-suggests-3-shares-check-targets-stop-loss-11797495261179.html",
-          "pubDate": "2026-12-17T14:28:06+05:30"
         }
       ]
     },
     "bs": {
       "ok": true,
-      "updated_at": "2026-12-17T19:09:04.871120+00:00",
+      "updated_at": "2026-12-17T22:45:39.194411+00:00",
       "items": [
         {
           "title": "BSE raises options transaction fees to match NSE, cuts cash segment charges",
@@ -1106,7 +1106,7 @@
     },
     "rbi": {
       "ok": true,
-      "updated_at": "2026-12-17T19:09:04.907378+00:00",
+      "updated_at": "2026-12-17T22:45:39.266419+00:00",
       "items": [
         {
           "title": "Governor’s Interaction with MSMEs and Banks",

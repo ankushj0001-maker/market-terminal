@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:45:39.266434+00:00",
+  "generated_at": "2026-12-18T01:50:03.069912+00:00",
   "indices": {
     "nifty50": {
       "price": 25660.25,
@@ -25,22 +25,22 @@
         25616.349609375,
         25640.69921875,
         25653.400390625,
-        25630.150390625,
+        25630.650390625,
         25626.150390625,
         25643.349609375,
         25635.25,
         25627.05078125,
-        25626.69921875,
+        25626.650390625,
         25641.650390625,
         25650.849609375,
-        25658.19921875,
+        25658.099609375,
         25643.900390625,
         25610.55078125,
         25611.849609375,
         25618.19921875,
         25621.05078125,
         25613.69921875,
-        25619.150390625,
+        25619.400390625,
         25593.30078125,
         25604.900390625,
         25623.5,
@@ -51,24 +51,24 @@
         25622.44921875,
         25658.30078125,
         25652.75,
-        25646.650390625,
+        25646.900390625,
         25664.0,
         25643.349609375,
         25638.349609375,
         25647.30078125,
-        25636.849609375,
+        25636.900390625,
         25643.150390625,
         25615.599609375,
         25620.80078125,
         25634.150390625,
         25641.400390625,
         25642.0,
-        25646.25,
+        25645.400390625,
         25662.55078125,
         25660.25
       ],
       "ok": true,
-      "updated_at": "2026-12-17T22:45:36.829928+00:00"
+      "updated_at": "2026-12-18T01:50:01.244897+00:00"
     },
     "sensex": {
       "price": 83527.41,
@@ -137,7 +137,7 @@
         83527.40625
       ],
       "ok": true,
-      "updated_at": "2026-12-17T22:45:36.971537+00:00"
+      "updated_at": "2026-12-18T01:50:01.304024+00:00"
     },
     "banknifty": {
       "price": 63579.75,
@@ -167,7 +167,7 @@
         63521.0,
         63564.3984375,
         63549.05078125,
-        63528.6015625,
+        63528.8984375,
         63517.5,
         63551.8515625,
         63523.3515625,
@@ -201,12 +201,12 @@
         63544.6484375,
         63577.1484375,
         63572.6015625,
-        63589.5,
+        63588.3515625,
         63610.0,
         63579.75
       ],
       "ok": true,
-      "updated_at": "2026-12-17T22:45:37.097438+00:00"
+      "updated_at": "2026-12-18T01:50:01.402248+00:00"
     },
     "vix": {
       "price": 14.163,
@@ -275,114 +275,24 @@
         14.162500381469727
       ],
       "ok": true,
-      "updated_at": "2026-12-17T22:45:37.259273+00:00"
+      "updated_at": "2026-12-18T01:50:01.458516+00:00"
     },
     "usdinr": {
       "price": 92.283,
-      "change": 0.203,
-      "pct": 0.2205,
+      "change": 0.0,
+      "pct": 0.0,
       "closes": [
-        92.12750244140625,
-        92.13500213623047,
-        92.12999725341797,
-        92.13749694824219,
-        92.15750122070312,
-        92.1500015258789,
-        92.17749786376953,
-        92.1675033569336,
-        92.19999694824219,
-        92.21499633789062,
-        92.2074966430664,
-        92.1875,
-        92.20249938964844,
-        92.20999908447266,
-        92.2020034790039,
-        92.2074966430664,
-        92.18000030517578,
-        92.14299774169922,
-        92.18250274658203,
-        92.2249984741211,
-        92.24749755859375,
-        92.27749633789062,
-        92.2770004272461,
-        92.2925033569336,
-        92.29000091552734,
-        92.26249694824219,
-        92.2249984741211,
-        92.25,
-        92.23999786376953,
-        92.2300033569336,
-        92.27249908447266,
-        92.30249786376953,
-        92.27999877929688,
-        92.24749755859375,
-        92.24749755859375,
-        92.26499938964844,
-        92.2925033569336,
-        92.29499816894531,
-        92.33499908447266,
-        92.30000305175781,
-        92.32499694824219,
-        92.3125,
-        92.31749725341797,
-        92.3324966430664,
-        92.2925033569336,
-        92.2925033569336,
-        92.08999633789062,
-        92.28299713134766,
-        92.28299713134766,
-        92.28299713134766,
-        92.28299713134766,
-        92.28299713134766,
-        92.28299713134766,
-        92.28299713134766,
-        92.28299713134766,
-        92.29000091552734,
-        92.28299713134766,
-        92.28299713134766,
         92.28299713134766,
         92.28299713134766
       ],
       "ok": true,
-      "updated_at": "2026-12-17T22:45:37.404079+00:00"
+      "updated_at": "2026-12-18T01:50:01.508328+00:00"
     },
     "gold": {
-      "price": 3714.2,
-      "change": 75.4,
-      "pct": 2.0721,
+      "price": 3724.6,
+      "change": -10.0,
+      "pct": -0.2678,
       "closes": [
-        3706.699951171875,
-        3707.39990234375,
-        3712.800048828125,
-        3711.300048828125,
-        3713.300048828125,
-        3718.300048828125,
-        3722.5,
-        3723.199951171875,
-        3727.300048828125,
-        3729.60009765625,
-        3727.800048828125,
-        3730.39990234375,
-        3733.199951171875,
-        3734.5,
-        3734.0,
-        3735.300048828125,
-        3732.5,
-        3727.199951171875,
-        3722.10009765625,
-        3722.89990234375,
-        3726.60009765625,
-        3728.300048828125,
-        3728.699951171875,
-        3725.199951171875,
-        3725.0,
-        3730.5,
-        3729.699951171875,
-        3730.5,
-        3728.0,
-        3729.300048828125,
-        3731.89990234375,
-        3731.5,
         3731.0,
         3731.800048828125,
         3733.699951171875,
@@ -391,7 +301,7 @@
         3729.39990234375,
         3728.10009765625,
         3728.39990234375,
-        3728.39990234375,
+        3728.0,
         3729.39990234375,
         3731.800048828125,
         3729.89990234375,
@@ -410,48 +320,48 @@
         3715.0,
         3714.199951171875,
         3714.199951171875,
-        3714.199951171875
+        3715.199951171875,
+        3712.5,
+        3711.10009765625,
+        3711.0,
+        3709.300048828125,
+        3708.699951171875,
+        3708.300048828125,
+        3714.0,
+        3712.89990234375,
+        3714.0,
+        3710.60009765625,
+        3710.0,
+        3712.300048828125,
+        3711.300048828125,
+        3707.300048828125,
+        3708.89990234375,
+        3707.5,
+        3706.5,
+        3709.800048828125,
+        3706.800048828125,
+        3709.199951171875,
+        3709.89990234375,
+        3715.300048828125,
+        3719.39990234375,
+        3714.5,
+        3718.699951171875,
+        3717.0,
+        3721.5,
+        3724.10009765625,
+        3725.800048828125,
+        3721.800048828125,
+        3724.60009765625,
+        3724.60009765625
       ],
       "ok": true,
-      "updated_at": "2026-12-17T22:45:37.609922+00:00"
+      "updated_at": "2026-12-18T01:50:01.589653+00:00"
     },
     "crude": {
-      "price": 80.64,
-      "change": 2.7,
-      "pct": 3.4642,
+      "price": 80.63,
+      "change": -0.28,
+      "pct": -0.3461,
       "closes": [
-        81.05000305175781,
-        80.91999816894531,
-        81.02999877929688,
-        80.94000244140625,
-        80.76000213623047,
-        80.68000030517578,
-        80.44999694824219,
-        80.56999969482422,
-        80.58000183105469,
-        80.66999816894531,
-        80.77999877929688,
-        80.80000305175781,
-        80.73999786376953,
-        80.69000244140625,
-        80.80000305175781,
-        80.69999694824219,
-        80.61000061035156,
-        80.69000244140625,
-        80.7300033569336,
-        80.54000091552734,
-        80.56999969482422,
-        80.69999694824219,
-        80.63999938964844,
-        80.68000030517578,
-        80.70999908447266,
-        80.80999755859375,
-        80.75,
-        80.70999908447266,
-        80.9000015258789,
-        80.7300033569336,
-        80.66000366210938,
-        80.66000366210938,
         80.62999725341797,
         80.66000366210938,
         80.6500015258789,
@@ -479,10 +389,42 @@
         80.56999969482422,
         80.61000061035156,
         80.63999938964844,
-        80.63999938964844
+        80.58999633789062,
+        80.5199966430664,
+        80.48999786376953,
+        80.4000015258789,
+        80.4000015258789,
+        80.4000015258789,
+        80.41000366210938,
+        80.41999816894531,
+        80.44000244140625,
+        80.38999938964844,
+        80.41999816894531,
+        80.44999694824219,
+        80.44999694824219,
+        80.51000213623047,
+        80.55000305175781,
+        80.52999877929688,
+        80.5199966430664,
+        80.52999877929688,
+        80.56999969482422,
+        80.5999984741211,
+        80.58999633789062,
+        80.63999938964844,
+        80.5999984741211,
+        80.62000274658203,
+        80.52999877929688,
+        80.44999694824219,
+        80.36000061035156,
+        80.44999694824219,
+        80.37000274658203,
+        80.41000366210938,
+        80.55000305175781,
+        80.62999725341797,
+        80.62999725341797
       ],
       "ok": true,
-      "updated_at": "2026-12-17T22:45:37.782747+00:00"
+      "updated_at": "2026-12-18T01:50:01.662312+00:00"
     },
     "us10y": {
       "price": 4.971,
@@ -551,43 +493,43 @@
         4.970999717712402
       ],
       "ok": true,
-      "updated_at": "2026-12-17T22:45:37.970144+00:00"
+      "updated_at": "2026-12-18T01:50:01.714957+00:00"
     }
   },
   "feeds": {
     "et": {
       "ok": true,
-      "updated_at": "2026-12-17T22:45:38.177827+00:00",
+      "updated_at": "2026-12-18T01:50:01.848581+00:00",
       "items": [
         {
-          "title": "'Triple Witching': Record $7.6 trillion options expiry puts Wall Street on alert as year end volatility looms",
-          "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/triple-witching-record-7-6-trillion-options-expiry-puts-wall-street-on-alert-as-year-end-volatility-looms/articleshow/136832012.cms",
-          "pubDate": "2026-12-18T00:50:36+05:30"
+          "title": "Supreet Chemicals sets Rs 134-142 price band for Rs 400 crore IPO",
+          "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/supreet-chemicals-sets-rs-134-142-price-band-for-rs-400-crore-ipo/articleshow/136836682.cms",
+          "pubDate": "2026-12-18T06:32:55+05:30"
         },
         {
-          "title": "Fed’s Beth Hammack signals more rate hikes in 2027; Goolsbee flags AI spending",
-          "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/feds-beth-hammack-signals-more-rate-hikes-in-2027-as-inflation-risks-persist-goolsbee-flags-ai-spending/articleshow/136830391.cms",
-          "pubDate": "2026-12-17T23:36:57+05:30"
+          "title": "FPIs may get relief from disclosure rules as Sebi shifts onus to India Inc",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-may-shift-onus-of-disclosure-from-fpis-to-india-inc/articleshow/136836403.cms",
+          "pubDate": "2026-12-18T06:23:11+05:30"
         },
         {
-          "title": "Zydus Lifesciences shares rally over 8% to hit 52-week high on Health Canada nod for Keytruda biosimilar review",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/zydus-lifesciences-shares-rally-over-8-to-hit-52-week-high-on-health-canada-nod-for-keytruda-biosimilar-review/articleshow/136815996.cms",
-          "pubDate": "2026-12-17T14:57:56+05:30"
+          "title": "Global Market Today: Asian stocks gain on AI trade bounce, bonds drop",
+          "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-gain-on-ai-trade-bounce-bonds-drop/articleshow/136836527.cms",
+          "pubDate": "2026-12-18T06:18:11+05:30"
         },
         {
-          "title": "Carlsberg India vs United Breweries: How soon-to-be-listed Tuborg beer-maker stacks up against listed Kingfisher-maker",
-          "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlsberg-india-vs-united-breweries-how-soon-to-be-listed-tuborg-beer-maker-stacks-up-against-listed-kingfisher-maker/articleshow/136814695.cms",
-          "pubDate": "2026-12-17T14:06:03+05:30"
+          "title": "TCS share in Tata Group's market cap hits 19-year low",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/tcs-share-in-tata-groups-market-cap-hits-19-year-low/articleshow/136835654.cms",
+          "pubDate": "2026-12-18T05:52:39+05:30"
         },
         {
-          "title": "Just Rs 6000 crore away: Can India's IPO market rake in record Rs 2 lakh crore before 2026 ends?",
-          "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/just-rs-6000-crore-away-can-indias-ipo-market-rake-in-record-2-lakh-crore-before-2026-ends/articleshow/136812522.cms",
-          "pubDate": "2026-12-17T12:35:04+05:30"
+          "title": "Fibe shares rebound after muted debut, end 8.4% above IPO price",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/fibe-shares-rebound-after-muted-debut-end-8-4-above-ipo-price/articleshow/136836016.cms",
+          "pubDate": "2026-12-18T05:51:28+05:30"
         },
         {
-          "title": "Mutual funds sold 72% of Nifty stocks but bought 57% of smallcaps: Is smart money looking beyond bluechips?",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/mutual-funds-sold-72-of-nifty-stocks-but-bought-57-of-smallcaps-is-smart-money-looking-beyond-bluechips/articleshow/136808116.cms",
-          "pubDate": "2026-12-17T08:58:14+05:30"
+          "title": "Shriram Finance, Vedanta Aluminium to gain in index shuffle",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/index-reshuffle-shriram-finance-gains-391-million-as-trent-faces-329-million-outflow/articleshow/136836225.cms",
+          "pubDate": "2026-12-18T05:50:04+05:30"
         },
         {
           "title": "India's 10-year G-sec yield may ease to 7.1% by December-end, 6.75-7% by March 2027: SBI",
@@ -712,8 +654,8 @@
       ]
     },
     "mc": {
-      "ok": false,
-      "updated_at": "2026-12-17T14:16:33.160147+00:00",
+      "ok": true,
+      "updated_at": "2026-12-18T01:50:02.294028+00:00",
       "items": [
         {
           "title": "Buy HDFC Bank; target of Rs 1,850: ICICI Securities",
@@ -794,8 +736,38 @@
     },
     "lm": {
       "ok": true,
-      "updated_at": "2026-12-17T22:45:38.658688+00:00",
+      "updated_at": "2026-12-18T01:50:02.687611+00:00",
       "items": [
+        {
+          "title": "MCX, Lupin, Eternal shares: Top 3 stocks to buy on 18 Dec; check expected returns, stop loss, target price",
+          "link": "https://www.livemint.com/market/stock-market-news/mcx-lupin-eternal-shares-top-3-stocks-to-buy-on-18-dec-check-expected-returns-stop-loss-target-price-11797556121408.html",
+          "pubDate": "2026-12-18T07:05:24+05:30"
+        },
+        {
+          "title": "Stock market outlook today, 18 Dec:Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+          "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-18-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cue-11797554036009.html",
+          "pubDate": "2026-12-18T06:36:21+05:30"
+        },
+        {
+          "title": "Japan’s Listed Company Count Set for Biggest Drop Since 2013",
+          "link": "https://www.livemint.com/market/japans-listed-company-count-set-for-biggest-drop-since-2013-11797554283619.html",
+          "pubDate": "2026-12-18T06:08:03+05:30"
+        },
+        {
+          "title": "Inverse ETFs on the table as fund houses seek derivatives access",
+          "link": "https://www.livemint.com/market/inverse-etfs-in-india-futures-and-options-trading-sebi-mutual-fund-rules-11797494349671.html",
+          "pubDate": "2026-12-18T05:50:45+05:30"
+        },
+        {
+          "title": "Stock recommendations for 18 December from MarketSmith India",
+          "link": "https://www.livemint.com/market/stock-market-news/stock-market-today-18-december-2026-11797506719827.html",
+          "pubDate": "2026-12-18T05:45:25+05:30"
+        },
+        {
+          "title": "HKMA’s New Yuan Liquidity Facility Faces Cost, Setup Hurdles",
+          "link": "https://www.livemint.com/market/hkmas-new-yuan-liquidity-facility-faces-cost-setup-hurdles-11797552753842.html",
+          "pubDate": "2026-12-18T05:42:33+05:30"
+        },
         {
           "title": "US Treasuries Plunge as Haven Demand Wanes and Stocks Climb",
           "link": "https://www.livemint.com/market/us-treasuries-plunge-as-haven-demand-wanes-and-stocks-climb-11797543024697.html",
@@ -915,42 +887,12 @@
           "title": "US Stock Market Today: Nasdaq futures jump 2% as AI rally lifts sentiment; Nvidia gains 5%, Micron results in focus",
           "link": "https://www.livemint.com/market/stock-market-news/us-stock-market-today-nasdaq-futures-jump-2-as-ai-rally-lifts-sentiment-nvidia-gains-5-micron-results-in-focus-11797501637645.html",
           "pubDate": "2026-12-17T16:04:12+05:30"
-        },
-        {
-          "title": "Unimech Aerospace share price jumps 10% as Nuvama initiates coverage with Buy, sees 24% upside |What lies ahead? Targets",
-          "link": "https://www.livemint.com/market/stock-market-news/unimech-aerospace-share-price-jumps-10-as-nuvama-initiates-coverage-with-buy-sees-24-upside-what-lies-ahead-targets-11797499660139.html",
-          "pubDate": "2026-12-17T15:59:11+05:30"
-        },
-        {
-          "title": "Bears hold Bitcoin, loses 50% value this year, faring worse than stocks, bonds, commodities, gold amid tumultuous year",
-          "link": "https://www.livemint.com/market/cryptocurrency/bears-hold-bitcoin-loses-50-pc-value-this-year-faring-worse-than-stocks-bonds-commodities-and-gold-amid-tumultuous-2026-11797499603188.html",
-          "pubDate": "2026-12-17T15:54:56+05:30"
-        },
-        {
-          "title": "Willing to pick a Tata Group stock? Tata Motors vs Tata Steel: Which stock to buy amid Indian stock market's rebound?",
-          "link": "https://www.livemint.com/market/stock-market-news/willing-to-pick-a-tata-group-stock-tata-motors-vs-tata-steel-which-stock-to-buy-amid-indian-stock-markets-rebound-11797495418314.html",
-          "pubDate": "2026-12-17T15:47:58+05:30"
-        },
-        {
-          "title": "Bonus issue, dividend on cards: Up 323% from 52-week low, this multibagger small-cap stock board to meet on Dec 23",
-          "link": "https://www.livemint.com/market/stock-market-news/bonus-issue-dividend-on-cards-up-323-from-52-week-low-this-multibagger-small-cap-stock-board-to-meet-on-dec-23-11797498042928.html",
-          "pubDate": "2026-12-17T15:16:24+05:30"
-        },
-        {
-          "title": "Dividend jackpot: Who paid the biggest dividends in 2026? TCS, HDFC Bank, ITC, Infosys or ONGC? Top 7 companies ranked",
-          "link": "https://www.livemint.com/market/stock-market-news/dividend-jackpot-who-paid-the-biggest-dividends-in-2026-tcs-hdfc-bank-itc-infosys-or-ongc-top-7-companies-ranked-11797497394750.html",
-          "pubDate": "2026-12-17T15:12:07+05:30"
-        },
-        {
-          "title": "Reliance Industries stock falls 10% in a month; Will Venezuela oil deal revive investor interest? Buy?",
-          "link": "https://www.livemint.com/market/stock-market-news/reliance-industries-stock-falls-10-in-a-month-will-venezuela-oil-deal-revive-investor-interest-buy-11797495643465.html",
-          "pubDate": "2026-12-17T15:09:23+05:30"
         }
       ]
     },
     "bs": {
       "ok": true,
-      "updated_at": "2026-12-17T22:45:39.194411+00:00",
+      "updated_at": "2026-12-18T01:50:02.887390+00:00",
       "items": [
         {
           "title": "BSE raises options transaction fees to match NSE, cuts cash segment charges",
@@ -1106,7 +1048,7 @@
     },
     "rbi": {
       "ok": true,
-      "updated_at": "2026-12-17T22:45:39.266419+00:00",
+      "updated_at": "2026-12-18T01:50:03.069903+00:00",
       "items": [
         {
           "title": "Governor’s Interaction with MSMEs and Banks",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:30:21.822257+00:00",
+  "generated_at": "2026-12-19T01:39:27.091361+00:00",
   "indices": {
     "nifty50": {
       "price": 25728.55,
@@ -7,27 +7,27 @@
       "pct": 0.241,
       "closes": [
         25677.80078125,
-        25704.75,
-        25729.55078125,
+        25705.19921875,
+        25729.19921875,
         25708.849609375,
         25720.099609375,
-        25751.80078125,
+        25751.69921875,
         25758.69921875,
         25759.099609375,
-        25766.44921875,
+        25766.05078125,
         25759.849609375,
         25743.099609375,
         25744.44921875,
         25762.849609375,
-        25765.75,
+        25765.80078125,
         25773.44921875,
-        25708.650390625,
+        25708.55078125,
         25706.80078125,
         25723.849609375,
         25731.099609375,
         25722.5,
         25725.5,
-        25740.25,
+        25740.400390625,
         25749.599609375,
         25742.25,
         25748.650390625,
@@ -36,7 +36,7 @@
         25721.80078125,
         25731.849609375,
         25743.599609375,
-        25754.05078125,
+        25753.75,
         25738.19921875,
         25736.599609375,
         25729.150390625,
@@ -55,20 +55,20 @@
         25780.099609375,
         25787.94921875,
         25780.849609375,
-        25778.30078125,
-        25774.0,
-        25774.30078125,
+        25778.099609375,
+        25773.80078125,
+        25774.69921875,
         25765.099609375,
         25783.599609375,
-        25794.19921875,
-        25798.349609375,
-        25796.599609375,
-        25803.849609375,
-        25809.05078125,
+        25795.44921875,
+        25798.25,
+        25796.650390625,
+        25804.44921875,
+        25808.099609375,
         25728.55078125
       ],
       "ok": true,
-      "updated_at": "2026-12-18T22:30:20.844583+00:00"
+      "updated_at": "2026-12-19T01:39:25.376440+00:00"
     },
     "sensex": {
       "price": 83912.12,
@@ -137,7 +137,7 @@
         83912.1171875
       ],
       "ok": true,
-      "updated_at": "2026-12-18T22:30:20.901251+00:00"
+      "updated_at": "2026-12-19T01:39:25.432409+00:00"
     },
     "banknifty": {
       "price": 63909.6,
@@ -155,12 +155,12 @@
         63871.19921875,
         63887.3984375,
         63802.8515625,
-        63835.8515625,
-        63915.19921875,
+        63836.8515625,
+        63913.55078125,
         63887.1015625,
         63930.3984375,
         63803.30078125,
-        63788.6484375,
+        63785.1015625,
         63836.0,
         63880.25,
         63823.0,
@@ -179,7 +179,7 @@
         63783.1484375,
         63758.8515625,
         63709.8515625,
-        63760.6484375,
+        63759.94921875,
         63815.6015625,
         63841.94921875,
         63869.6015625,
@@ -193,7 +193,7 @@
         63945.69921875,
         63972.1484375,
         63933.3515625,
-        63908.3515625,
+        63908.05078125,
         63887.6015625,
         63923.5,
         63929.25,
@@ -206,7 +206,7 @@
         63909.6015625
       ],
       "ok": true,
-      "updated_at": "2026-12-18T22:30:21.212806+00:00"
+      "updated_at": "2026-12-19T01:39:25.496896+00:00"
     },
     "vix": {
       "price": 13.392,
@@ -275,13 +275,14 @@
         13.392499923706055
       ],
       "ok": true,
-      "updated_at": "2026-12-18T22:30:21.266540+00:00"
+      "updated_at": "2026-12-19T01:39:25.554634+00:00"
     },
     "usdinr": {
       "price": 92.295,
       "change": 0.012,
       "pct": 0.013,
       "closes": [
+        92.3125,
         92.36000061035156,
         92.3499984741211,
         92.36000061035156,
@@ -340,11 +341,10 @@
         92.29499816894531,
         92.29499816894531,
         92.29499816894531,
-        92.29499816894531,
         92.29499816894531
       ],
       "ok": true,
-      "updated_at": "2026-12-18T22:30:21.331386+00:00"
+      "updated_at": "2026-12-19T01:39:25.625761+00:00"
     },
     "gold": {
       "price": 3675.1,
@@ -357,7 +357,7 @@
         3663.5,
         3663.199951171875,
         3664.10009765625,
-        3669.0,
+        3668.800048828125,
         3673.5,
         3672.39990234375,
         3671.39990234375,
@@ -367,16 +367,16 @@
         3676.199951171875,
         3675.5,
         3676.5,
-        3677.39990234375,
+        3677.699951171875,
         3673.39990234375,
         3675.800048828125,
         3674.199951171875,
-        3672.800048828125,
+        3673.0,
         3673.0,
         3672.89990234375,
         3673.89990234375,
         3672.300048828125,
-        3672.5,
+        3672.60009765625,
         3669.60009765625,
         3666.39990234375,
         3668.300048828125,
@@ -397,7 +397,7 @@
         3671.5,
         3669.300048828125,
         3668.39990234375,
-        3664.89990234375,
+        3665.0,
         3669.5,
         3670.5,
         3671.199951171875,
@@ -408,12 +408,12 @@
         3672.89990234375,
         3673.199951171875,
         3675.10009765625,
-        3675.699951171875,
+        3675.60009765625,
         3675.10009765625,
         3675.10009765625
       ],
       "ok": true,
-      "updated_at": "2026-12-18T22:30:21.391362+00:00"
+      "updated_at": "2026-12-19T01:39:25.710319+00:00"
     },
     "crude": {
       "price": 81.05,
@@ -424,7 +424,7 @@
         80.80000305175781,
         80.83999633789062,
         80.91000366210938,
-        80.9800033569336,
+        80.97000122070312,
         81.08000183105469,
         81.12999725341797,
         81.19999694824219,
@@ -439,11 +439,11 @@
         81.23999786376953,
         81.29000091552734,
         81.20999908447266,
-        81.08000183105469,
+        81.08999633789062,
         81.1500015258789,
         81.08000183105469,
         81.16999816894531,
-        80.83000183105469,
+        80.83999633789062,
         80.91000366210938,
         80.86000061035156,
         80.81999969482422,
@@ -472,17 +472,17 @@
         81.0199966430664,
         81.0,
         80.94999694824219,
-        81.02999877929688,
+        81.0199966430664,
         80.94000244140625,
         80.91999816894531,
         81.08000183105469,
-        81.04000091552734,
+        81.02999877929688,
         81.0199966430664,
         81.05000305175781,
         81.05000305175781
       ],
       "ok": true,
-      "updated_at": "2026-12-18T22:30:21.447567+00:00"
+      "updated_at": "2026-12-19T01:39:25.764962+00:00"
     },
     "us10y": {
       "price": 4.979,
@@ -551,13 +551,13 @@
         4.979000091552734
       ],
       "ok": true,
-      "updated_at": "2026-12-18T22:30:21.513306+00:00"
+      "updated_at": "2026-12-19T01:39:25.816851+00:00"
     }
   },
   "feeds": {
     "et": {
       "ok": true,
-      "updated_at": "2026-12-18T22:30:21.550670+00:00",
+      "updated_at": "2026-12-19T01:39:25.870227+00:00",
       "items": [
         {
           "title": "Micron slides over 10% as sales outlook raises concerns over AI demand",
@@ -712,8 +712,8 @@
       ]
     },
     "mc": {
-      "ok": false,
-      "updated_at": "2026-12-18T14:07:21.132212+00:00",
+      "ok": true,
+      "updated_at": "2026-12-19T01:39:25.973455+00:00",
       "items": [
         {
           "title": "Buy HDFC Bank; target of Rs 1,850: ICICI Securities",
@@ -794,8 +794,18 @@
     },
     "lm": {
       "ok": true,
-      "updated_at": "2026-12-18T22:30:21.709469+00:00",
+      "updated_at": "2026-12-19T01:39:26.046014+00:00",
       "items": [
+        {
+          "title": "InCred Holdings vs Poonawalla Fincorp: which NBFC stock is better?",
+          "link": "https://www.livemint.com/market/stock-market-news/incred-holdings-vs-poonawalla-fincorp-incred-holdings-ipo-nbfc-stock-11797593929380.html",
+          "pubDate": "2026-12-19T07:00:42+05:30"
+        },
+        {
+          "title": "Wall Street Regulator Scraps Equities Trade-Through Rule",
+          "link": "https://www.livemint.com/market/wall-street-regulator-scraps-equities-trade-through-rule-11797638701533.html",
+          "pubDate": "2026-12-19T05:35:00+05:30"
+        },
         {
           "title": "CLO Mixes Private Credit, Syndicated Debt in First for US Market",
           "link": "https://www.livemint.com/market/clo-mixes-private-credit-syndicated-debt-in-first-for-us-market-11797624715400.html",
@@ -935,22 +945,12 @@
           "title": "NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target",
           "link": "https://www.livemint.com/market/stock-market-news/nse-vs-bse-which-exchange-stock-to-buy-after-sharp-rally-brokerage-upgrades-and-fee-changes-experts-decode-target-11797580673602.html",
           "pubDate": "2026-12-18T14:22:28+05:30"
-        },
-        {
-          "title": "₹0.43 to  ₹110.28: Bonus shares, dividend-bound multibagger penny stock turns  ₹1 lakh into  ₹2.56 crore in 5 years",
-          "link": "https://www.livemint.com/market/stock-market-news/rs-0-43-to-rs-110-28-bonus-shares-dividend-bound-multibagger-penny-stock-turns-rs-1-lakh-into-rs-2-56-crore-in-5-years-11797579565675.html",
-          "pubDate": "2026-12-18T14:06:54+05:30"
-        },
-        {
-          "title": "BPCL’s portfolio diversification bet on Andhra refinery relies on execution excellence",
-          "link": "https://www.livemint.com/market/mark-to-market/bpcl-share-price-bpcl-andhra-refinery-project-oil-and-gas-stocks-india-11797578935800.html",
-          "pubDate": "2026-12-18T13:52:28+05:30"
         }
       ]
     },
     "bs": {
       "ok": true,
-      "updated_at": "2026-12-18T22:30:21.764703+00:00",
+      "updated_at": "2026-12-19T01:39:26.172856+00:00",
       "items": [
         {
           "title": "Sebi mandates regulatory nods for financial ads with celebrities",
@@ -966,6 +966,11 @@
           "title": "BSE shares surge over 9% as brokerages raise targets after fee hike",
           "link": "https://www.business-standard.com/markets/news/bse-shares-surge-over-9-as-brokerages-raise-targets-after-fee-hike-126121800733_1.html",
           "pubDate": "2026-12-18T20:25:50+05:30"
+        },
+        {
+          "title": "WazirX Year End Report shows 47% of New Users Traded Again Within 30 Days; Survey of 24000 users reveal trading intent for 2027",
+          "link": "https://www.business-standard.com/content/press-releases-ani/wazirx-year-end-report-shows-47-of-new-users-traded-again-within-30-days-survey-of-24000-users-reveal-trading-intent-for-2027-126121801061_1.html",
+          "pubDate": "2026-12-18T18:55:24+05:30"
         },
         {
           "title": "Premier, Waaree Energies, Emmvee Photovoltaic tank up to 12%; here's why",
@@ -1001,6 +1006,11 @@
           "title": "Sun Pharma surges 5%, hits new high; market cap crosses ₹5 trn, beats HUL",
           "link": "https://www.business-standard.com/markets/news/sun-pharma-surges-5-hits-new-high-market-cap-crosses-5-trn-beats-hul-126121800389_1.html",
           "pubDate": "2026-12-18T13:00:10+05:30"
+        },
+        {
+          "title": "EU adopts 22nd sanctions package on Russia, extends curbs through 2029",
+          "link": "https://www.business-standard.com/world-news/eu-adopts-22nd-sanctions-package-on-russia-extends-curbs-through-2029-126121800327_1.html",
+          "pubDate": "2026-12-18T12:25:04+05:30"
         },
         {
           "title": "Bulls in charge! Sun Pharma, Honasa, Urban Company, Ather hit record highs",
@@ -1091,22 +1101,12 @@
           "title": "Asian stocks edge higher after US tech rally; yen awaits BOJ rate call",
           "link": "https://www.business-standard.com/markets/news/asian-stocks-edge-higher-after-us-tech-rally-yen-awaits-boj-rate-call-126121800061_1.html",
           "pubDate": "2026-12-18T07:40:57+05:30"
-        },
-        {
-          "title": "Tech picks: Indiabulls favours DLF, Sun Pharma, Data Patterns; here's why",
-          "link": "https://www.business-standard.com/markets/news/tech-picks-indiabulls-securities-favours-dlf-sun-pharma-data-patterns-here-s-why-126121800060_1.html",
-          "pubDate": "2026-12-18T07:30:13+05:30"
-        },
-        {
-          "title": "BSE raises options transaction fees to match NSE, cuts cash segment charges",
-          "link": "https://www.business-standard.com/markets/news/bse-raises-options-transaction-fees-to-match-nse-cuts-cash-segment-charges-126121701188_1.html",
-          "pubDate": "2026-12-17T19:45:52+05:30"
         }
       ]
     },
     "rbi": {
       "ok": true,
-      "updated_at": "2026-12-18T22:30:21.822246+00:00",
+      "updated_at": "2026-12-19T01:39:27.091343+00:00",
       "items": [
         {
           "title": "RBI to conduct 28-day Variable Rate Repo (VRR) auction under LAF on December 21, 2026",

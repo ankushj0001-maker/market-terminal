@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:32:28.288091+00:00",
+  "generated_at": "2026-12-24T20:13:11.500328+00:00",
   "indices": {
     "nifty50": {
       "price": 25280.4,
@@ -68,7 +68,7 @@
         25280.400390625
       ],
       "ok": true,
-      "updated_at": "2026-12-24T14:32:27.305956+00:00"
+      "updated_at": "2026-12-24T20:13:09.590533+00:00"
     },
     "sensex": {
       "price": 82141.19,
@@ -137,7 +137,7 @@
         82141.1875
       ],
       "ok": true,
-      "updated_at": "2026-12-24T14:32:27.375743+00:00"
+      "updated_at": "2026-12-24T20:13:09.730204+00:00"
     },
     "banknifty": {
       "price": 62977.1,
@@ -206,13 +206,14 @@
         62977.1015625
       ],
       "ok": true,
-      "updated_at": "2026-12-24T14:32:27.429988+00:00"
+      "updated_at": "2026-12-24T20:13:09.860389+00:00"
     },
     "vix": {
-      "price": 12.655,
-      "change": -0.725,
-      "pct": -5.4185,
+      "price": 13.07,
+      "change": -0.31,
+      "pct": -2.3169,
       "closes": [
+        13.350000381469727,
         13.404999732971191,
         13.362500190734863,
         13.3100004196167,
@@ -271,22 +272,16 @@
         12.845000267028809,
         12.739999771118164,
         12.772500038146973,
-        12.694999694824219,
-        12.654999732971191
+        12.694999694824219
       ],
       "ok": true,
-      "updated_at": "2026-12-24T14:32:27.487918+00:00"
+      "updated_at": "2026-12-24T20:13:10.027427+00:00"
     },
     "usdinr": {
       "price": 92.827,
       "change": -0.008,
       "pct": -0.0086,
       "closes": [
-        92.8499984741211,
-        92.86250305175781,
-        92.83999633789062,
-        92.8550033569336,
-        92.83999633789062,
         92.82749938964844,
         92.81749725341797,
         92.81999969482422,
@@ -341,101 +336,177 @@
         92.8270034790039,
         92.8270034790039,
         92.8270034790039,
+        92.8270034790039,
+        92.8270034790039,
+        92.8270034790039,
+        92.8270034790039,
+        92.8270034790039,
         92.8270034790039
       ],
       "ok": true,
-      "updated_at": "2026-12-24T14:32:27.551125+00:00"
+      "updated_at": "2026-12-24T20:13:10.159221+00:00"
     },
     "gold": {
-      "price": 3652.6,
-      "change": 34.0,
-      "pct": 0.9396,
-      "closes": [],
-      "ok": true,
-      "updated_at": "2026-12-24T14:32:27.626854+00:00"
-    },
-    "crude": {
-      "price": 80.28,
-      "change": -1.01,
-      "pct": -1.2425,
-      "closes": [],
-      "ok": true,
-      "updated_at": "2026-12-24T14:32:27.715386+00:00"
-    },
-    "us10y": {
-      "price": 5.024,
-      "change": 0.013,
-      "pct": 0.2594,
+      "price": 3646.7,
+      "change": 28.1,
+      "pct": 0.7765,
       "closes": [
-        5.0320000648498535,
-        5.0279998779296875,
-        5.02400016784668,
-        5.022000312805176,
-        5.02400016784668,
-        5.022000312805176,
-        5.022000312805176,
-        5.019999980926514,
-        5.022000312805176,
-        5.022000312805176,
-        5.02400016784668,
-        5.026000022888184,
-        5.0279998779296875,
-        5.0320000648498535,
-        5.033999919891357,
-        5.033999919891357,
-        5.0360002517700195,
-        5.0320000648498535,
-        5.0360002517700195,
-        5.038000106811523,
-        5.038000106811523,
-        5.039999961853027,
-        5.039999961853027,
-        5.0360002517700195,
-        5.033999919891357,
-        5.0320000648498535,
-        5.0279998779296875,
-        5.0279998779296875,
-        5.0279998779296875,
-        5.026000022888184,
-        5.02400016784668,
-        5.02400016784668,
-        5.02400016784668,
-        5.02400016784668,
-        5.026000022888184,
-        5.0279998779296875,
-        5.029999732971191,
-        5.0320000648498535,
-        5.029999732971191,
-        5.0320000648498535,
-        5.033999919891357,
-        5.033999919891357,
-        5.0320000648498535,
-        5.0320000648498535,
-        5.029999732971191,
-        5.02400016784668,
-        5.02400016784668,
-        5.026000022888184,
-        5.02400016784668,
-        5.0279998779296875,
-        5.0279998779296875,
-        5.0279998779296875,
-        5.0279998779296875,
-        5.0279998779296875,
-        5.0279998779296875,
-        5.0279998779296875,
-        5.0279998779296875,
-        5.029999732971191,
-        5.029999732971191,
-        5.0279998779296875
+        3646.5,
+        3649.0,
+        3645.60009765625,
+        3651.5,
+        3648.60009765625,
+        3654.89990234375,
+        3659.39990234375,
+        3660.60009765625,
+        3661.800048828125,
+        3662.199951171875,
+        3661.300048828125,
+        3657.60009765625,
+        3656.0,
+        3654.199951171875,
+        3654.60009765625,
+        3652.699951171875,
+        3649.89990234375,
+        3649.300048828125,
+        3648.60009765625,
+        3650.699951171875,
+        3647.800048828125,
+        3650.39990234375,
+        3648.60009765625,
+        3649.0,
+        3649.5,
+        3646.60009765625,
+        3644.199951171875,
+        3645.89990234375,
+        3645.800048828125,
+        3648.0,
+        3647.199951171875,
+        3647.60009765625,
+        3649.0,
+        3649.0,
+        3648.800048828125,
+        3646.199951171875,
+        3647.5,
+        3647.60009765625,
+        3648.0,
+        3643.89990234375,
+        3643.300048828125,
+        3644.800048828125,
+        3646.10009765625
       ],
       "ok": true,
-      "updated_at": "2026-12-24T14:32:27.772844+00:00"
+      "updated_at": "2026-12-24T20:13:10.330833+00:00"
+    },
+    "crude": {
+      "price": 80.93,
+      "change": -0.36,
+      "pct": -0.4429,
+      "closes": [
+        80.62999725341797,
+        80.58000183105469,
+        80.61000061035156,
+        80.58000183105469,
+        80.62999725341797,
+        80.55999755859375,
+        80.61000061035156,
+        80.72000122070312,
+        80.6500015258789,
+        80.70999908447266,
+        80.70999908447266,
+        80.83000183105469,
+        80.83999633789062,
+        80.87999725341797,
+        80.75,
+        80.81999969482422,
+        80.91999816894531,
+        80.87000274658203,
+        80.75,
+        80.75,
+        80.91000366210938,
+        81.0,
+        80.94999694824219,
+        80.9000015258789,
+        80.87000274658203,
+        80.94999694824219,
+        80.83000183105469,
+        80.80000305175781,
+        80.77999877929688,
+        80.81999969482422,
+        81.0,
+        81.02999877929688,
+        81.05000305175781,
+        81.08000183105469,
+        81.1500015258789,
+        81.22000122070312,
+        81.05000305175781,
+        80.98999786376953,
+        80.83999633789062,
+        80.7699966430664,
+        80.69999694824219,
+        80.52999877929688,
+        80.58000183105469
+      ],
+      "ok": true,
+      "updated_at": "2026-12-24T20:13:10.606621+00:00"
+    },
+    "us10y": {
+      "price": 5.028,
+      "change": 0.0,
+      "pct": 0.0,
+      "closes": [
+        5.0279998779296875,
+        5.0279998779296875,
+        5.02400016784668,
+        5.02400016784668,
+        5.026000022888184,
+        5.02400016784668,
+        5.02400016784668,
+        5.02400016784668,
+        5.029999732971191,
+        5.029999732971191,
+        5.0279998779296875,
+        5.029999732971191,
+        5.029999732971191,
+        5.0279998779296875,
+        5.029999732971191,
+        5.0279998779296875,
+        5.0279998779296875,
+        5.0279998779296875,
+        5.0320000648498535,
+        5.033999919891357,
+        5.0320000648498535,
+        5.0320000648498535,
+        5.0320000648498535,
+        5.0320000648498535,
+        5.0320000648498535,
+        5.0320000648498535,
+        5.029999732971191,
+        5.029999732971191,
+        5.0279998779296875,
+        5.0320000648498535,
+        5.0320000648498535,
+        5.029999732971191,
+        5.0279998779296875,
+        5.0279998779296875,
+        5.0279998779296875,
+        5.0279998779296875,
+        5.0279998779296875,
+        5.0279998779296875,
+        5.0279998779296875,
+        5.029999732971191,
+        5.029999732971191,
+        5.0320000648498535,
+        5.029999732971191
+      ],
+      "ok": true,
+      "updated_at": "2026-12-24T20:13:10.825577+00:00"
     }
   },
   "feeds": {
     "et": {
       "ok": true,
-      "updated_at": "2026-12-24T14:32:27.825378+00:00",
+      "updated_at": "2026-12-24T20:13:10.941724+00:00",
       "items": [
         {
           "title": "OYO shares surge 16% to hit new high, gain 33% over IPOprice; a look at key growth drivers and risks",
@@ -590,7 +661,7 @@
       ]
     },
     "mc": {
-      "ok": true,
+      "ok": false,
       "updated_at": "2026-12-24T14:32:28.160442+00:00",
       "items": [
         {
@@ -672,8 +743,43 @@
     },
     "lm": {
       "ok": true,
-      "updated_at": "2026-12-24T14:32:28.201847+00:00",
+      "updated_at": "2026-12-24T20:13:11.142326+00:00",
       "items": [
+        {
+          "title": "Oil Steadies With Little Sign of Harm to Hormuz Flows",
+          "link": "https://www.livemint.com/market/oil-steadies-with-little-sign-of-harm-to-hormuz-flows-11798142325891.html",
+          "pubDate": "2026-12-25T01:28:45+05:30"
+        },
+        {
+          "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown",
+          "link": "https://www.livemint.com/market/wall-street-higher-dollar-dips-as-trump-to-sign-chip-crackdown-11798141290077.html",
+          "pubDate": "2026-12-25T01:11:29+05:30"
+        },
+        {
+          "title": "Arabica coffee closes down after setting eight-week high",
+          "link": "https://www.livemint.com/market/arabica-coffee-closes-down-after-setting-eight-week-high-11798141226456.html",
+          "pubDate": "2026-12-25T01:10:25+05:30"
+        },
+        {
+          "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
+          "link": "https://www.livemint.com/market/dollar-heads-for-best-year-since-2022-on-fed-rate-outlook-yuan-gains-11798138609750.html",
+          "pubDate": "2026-12-25T00:26:49+05:30"
+        },
+        {
+          "title": "IPO listings in 2026: India account for 25% of global market debut - What is fuelling the country’s public issue boom?",
+          "link": "https://www.livemint.com/market/ipo-listings-in-2026-india-account-for-25-of-global-market-debut-what-is-fuelling-the-country-s-public-issue-boom-11798132431672.html",
+          "pubDate": "2026-12-24T23:22:05+05:30"
+        },
+        {
+          "title": "BIS denies certifying AI gold-testing device GoldSense for purity checks; maker issues clarification",
+          "link": "https://www.livemint.com/market/commodities/bis-denies-certifying-ai-gold-testing-device-goldsense-for-purity-checks-maker-issues-clarification-11798129503345.html",
+          "pubDate": "2026-12-24T22:11:52+05:30"
+        },
+        {
+          "title": "US Markets: Xerox shares jump 172% in 6 sessions! What's behind this explosive rally in Nasdaq stock? Explained",
+          "link": "https://www.livemint.com/market/stock-market-news/us-markets-xerox-shares-pop-172-in-6-sessions-whats-behind-this-explosive-rally-in-nasdaq-listed-stock-explained-11798125384343.html",
+          "pubDate": "2026-12-24T21:08:39+05:30"
+        },
         {
           "title": "Cyient DLM shares up 124% in 2026; firm cuts FY27 growth outlook, lowers margin guidance: What’s behind cautious stance?",
           "link": "https://www.livemint.com/market/stock-market-news/cyient-dlm-shares-up-124-in-2026-firm-cuts-fy27-growth-outlook-lowers-margin-guidance-what-s-behind-cautious-stance-11798118419706.html",
@@ -788,57 +894,32 @@
           "title": "Indian Oil Corporation dividend 2026: PSU stock announces interim payout | Here's amount, record date, history, returns",
           "link": "https://www.livemint.com/market/stock-market-news/indian-oil-corporation-dividend-2026-psu-stock-announces-interim-payout-heres-amount-record-date-history-returns-11798093424539.html",
           "pubDate": "2026-12-24T14:04:06+05:30"
-        },
-        {
-          "title": "Stock under  ₹100: Pharma shares crash 92% in 1 year! Hits 5% upper circuit today on this news",
-          "link": "https://www.livemint.com/market/stock-market-news/stock-under-rs-100-pharma-shares-crash-92-in-1-year-hits-5-upper-circuit-today-on-this-news-11798098784552.html",
-          "pubDate": "2026-12-24T13:53:53+05:30"
-        },
-        {
-          "title": "Tax hurdles reduce many GIFT City outbound funds to mere pooling vehicles",
-          "link": "https://www.livemint.com/market/gift-city-outbound-funds-tax-hurdles-offshore-master-funds-11798086335643.html",
-          "pubDate": "2026-12-24T13:48:56+05:30"
-        },
-        {
-          "title": "Quick Heal, TechD, TAC Infosec to eMudhra - 6 cybersecurity stocks to benefit as AI-cyberattacks rise | Experts decode",
-          "link": "https://www.livemint.com/market/stock-market-news/quick-heal-techd-tac-infosec-to-emudhra-6-cybersecurity-stocks-to-benefit-as-ai-fuels-cyberattacks-experts-decode-11798097748368.html",
-          "pubDate": "2026-12-24T13:48:53+05:30"
-        },
-        {
-          "title": "YES Bank shares surge 9.5% to over 2-month high, recover 34% from October lows to cross  ₹20: What's behind the rally?",
-          "link": "https://www.livemint.com/market/stock-market-news/yes-bank-shares-surge-9-5-to-over-2-month-high-recover-34-from-october-lows-to-cross-rs-20-whats-behind-the-rally-11798097362899.html",
-          "pubDate": "2026-12-24T13:48:15+05:30"
-        },
-        {
-          "title": "Index funds suffer worst year in seven as subdued equity returns, redemptions weigh on flows",
-          "link": "https://www.livemint.com/market/stock-market-news/india-index-funds-outflows-2026-weak-equity-market-returns-11798092859730.html",
-          "pubDate": "2026-12-24T13:29:01+05:30"
-        },
-        {
-          "title": "Metals producers face contrasting fortunes in 2027 after a robust 2026",
-          "link": "https://www.livemint.com/market/mark-to-market/india-steel-aluminium-stocks-outlook-2027-11798091327133.html",
-          "pubDate": "2026-12-24T13:21:52+05:30"
-        },
-        {
-          "title": "IRCTC dividend 2026: Board meeting soon to announce cash reward for shareholders; record date fixed",
-          "link": "https://www.livemint.com/market/stock-market-news/irctc-dividend-2026-board-meeting-soon-to-announce-cash-reward-for-shareholders-record-date-fixed-11798096172697.html",
-          "pubDate": "2026-12-24T13:15:32+05:30"
         }
       ]
     },
     "bs": {
       "ok": true,
-      "updated_at": "2026-12-24T14:32:28.231394+00:00",
+      "updated_at": "2026-12-24T20:13:11.406347+00:00",
       "items": [
         {
-          "title": "Just 0.2% of investors drive over 80% of NSE cash market turnover",
-          "link": "https://www.business-standard.com/markets/news/just-0-2-of-investors-drive-over-80-of-nse-cash-market-turnover-126122401103_1.html",
-          "pubDate": "2026-12-24T19:32:00+05:30"
+          "title": "Stocks get Christmas boost from US-China trade truce, dollar firm",
+          "link": "https://www.business-standard.com/markets/news/stocks-get-christmas-boost-from-us-china-trade-truce-dollar-firm-126122401277_1.html",
+          "pubDate": "2026-12-24T23:53:13+05:30"
+        },
+        {
+          "title": "Markets fall nearly 2% this week as global cues sour investor sentiment",
+          "link": "https://www.business-standard.com/markets/news/markets-fall-nearly-2-this-week-as-global-cues-sour-investor-sentiment-126122401462_1.html",
+          "pubDate": "2026-12-24T23:47:38+05:30"
+        },
+        {
+          "title": "Yes Bank shares jump nearly 7% as SMFG keeps door open to higher stake",
+          "link": "https://www.business-standard.com/markets/news/yes-bank-shares-jump-nearly-7-as-smfg-keeps-door-open-to-higher-stake-126122401174_1.html",
+          "pubDate": "2026-12-24T20:13:45+05:30"
         },
         {
           "title": "Sebi proposes tighter curbs on insider trading across all UPSI events",
           "link": "https://www.business-standard.com/markets/news/sebi-proposes-tighter-curbs-on-insider-trading-across-all-upsi-events-126122401049_1.html",
-          "pubDate": "2026-12-24T19:06:32+05:30"
+          "pubDate": "2026-12-24T19:06:39+05:30"
         },
         {
           "title": "Carlsberg India shares debut at 19.8% premium, close 18.5% higher",
@@ -969,22 +1050,12 @@
           "title": "Oil prices fall over 3% as Trump rules out immediate action against Iran",
           "link": "https://www.business-standard.com/markets/commodities/oil-prices-fall-over-3-as-trump-rules-out-immediate-action-against-iran-126122400042_1.html",
           "pubDate": "2026-12-24T09:05:45+05:30"
-        },
-        {
-          "title": "Carlsberg India set for debut as liquor makers prepare to tap IPO market",
-          "link": "https://www.business-standard.com/markets/ipo/carlsberg-india-set-for-debut-as-liquor-makers-prepare-to-tap-ipo-market-126122400112_1.html",
-          "pubDate": "2026-12-24T08:50:20+05:30"
-        },
-        {
-          "title": "BSE, M&M, Hindalco: Ajit Mishra bullish on 2 stocks, turns bearish on 1",
-          "link": "https://www.business-standard.com/markets/news/bse-m-m-hindalco-ajit-mishra-bullish-on-2-stocks-turns-bearish-on-1-126122400091_1.html",
-          "pubDate": "2026-12-24T08:07:13+05:30"
         }
       ]
     },
     "rbi": {
       "ok": true,
-      "updated_at": "2026-12-24T14:32:28.288082+00:00",
+      "updated_at": "2026-12-24T20:13:11.500315+00:00",
       "items": [
         {
           "title": "Auction of State Government Securities",

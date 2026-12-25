@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-25T00:12:20.797114+00:00",
+  "generated_at": "2026-12-25T05:52:08.387840+00:00",
   "indices": {
     "nifty50": {
       "price": 25280.4,
-      "change": -282.2,
-      "pct": -1.104,
+      "change": -245.6,
+      "pct": -0.9622,
       "closes": [
-        25334.099609375,
+        25334.0,
         25327.900390625,
         25326.05078125,
-        25301.150390625,
+        25301.25,
         25290.44921875,
-        25313.19921875,
+        25312.5,
         25337.849609375,
         25350.69921875,
         25338.94921875,
@@ -44,13 +44,13 @@
         25282.75,
         25267.900390625,
         25276.19921875,
-        25287.80078125,
+        25287.5,
         25281.150390625,
-        25265.900390625,
+        25265.80078125,
         25274.599609375,
         25281.55078125,
         25280.099609375,
-        25287.80078125,
+        25287.44921875,
         25279.599609375,
         25274.849609375,
         25280.5,
@@ -63,17 +63,17 @@
         25259.349609375,
         25271.900390625,
         25269.25,
-        25267.69921875,
-        25263.349609375,
+        25267.650390625,
+        25263.650390625,
         25280.400390625
       ],
       "ok": true,
-      "updated_at": "2026-12-25T00:12:19.735591+00:00"
+      "updated_at": "2026-12-25T05:52:06.437911+00:00"
     },
     "sensex": {
       "price": 82141.19,
-      "change": -1136.61,
-      "pct": -1.3648,
+      "change": -824.14,
+      "pct": -0.9934,
       "closes": [
         82371.6796875,
         82365.5390625,
@@ -137,12 +137,12 @@
         82141.1875
       ],
       "ok": true,
-      "updated_at": "2026-12-25T00:12:19.794708+00:00"
+      "updated_at": "2026-12-25T05:52:06.604179+00:00"
     },
     "banknifty": {
       "price": 62977.1,
-      "change": 70.2,
-      "pct": 0.1116,
+      "change": -13.4,
+      "pct": -0.0213,
       "closes": [
         62859.19921875,
         62902.3515625,
@@ -166,23 +166,23 @@
         63033.55078125,
         62972.75,
         62980.6484375,
-        63018.0,
+        63018.80078125,
         63055.3515625,
         63074.75,
         63152.05078125,
-        63128.69921875,
+        63125.0,
         63108.94921875,
         63151.6484375,
         63114.80078125,
-        63155.3515625,
+        63154.75,
         63132.1484375,
         63133.05078125,
         63194.6015625,
         63094.94921875,
         63068.55078125,
-        63042.1484375,
-        63055.55078125,
-        63085.8984375,
+        63038.25,
+        63056.30078125,
+        63085.30078125,
         63079.55078125,
         62956.75,
         62975.80078125,
@@ -197,23 +197,22 @@
         62985.5,
         62976.5,
         62952.25,
-        62942.3515625,
-        62917.55078125,
-        62978.80078125,
+        62937.75,
+        62911.6484375,
+        62978.1015625,
         62968.80078125,
         62961.69921875,
         62913.94921875,
         62977.1015625
       ],
       "ok": true,
-      "updated_at": "2026-12-25T00:12:19.847252+00:00"
+      "updated_at": "2026-12-25T05:52:06.782411+00:00"
     },
     "vix": {
-      "price": 13.07,
-      "change": -0.31,
-      "pct": -2.3169,
+      "price": 12.655,
+      "change": -0.725,
+      "pct": -5.4185,
       "closes": [
-        13.350000381469727,
         13.404999732971191,
         13.362500190734863,
         13.3100004196167,
@@ -272,18 +271,23 @@
         12.845000267028809,
         12.739999771118164,
         12.772500038146973,
-        12.694999694824219
+        12.694999694824219,
+        12.654999732971191
       ],
       "ok": true,
-      "updated_at": "2026-12-25T00:12:19.908431+00:00"
+      "updated_at": "2026-12-25T05:52:06.953268+00:00"
     },
     "usdinr": {
-      "price": 92.827,
-      "change": -0.008,
-      "pct": -0.0086,
-      "closes": [],
+      "price": 92.93,
+      "change": 0.103,
+      "pct": 0.111,
+      "closes": [
+        92.8270034790039,
+        92.93000030517578,
+        92.93000030517578
+      ],
       "ok": true,
-      "updated_at": "2026-12-25T00:12:19.957299+00:00"
+      "updated_at": "2026-12-25T05:52:07.120699+00:00"
     },
     "gold": {
       "price": 3646.7,
@@ -292,9 +296,9 @@
       "closes": [
         3646.5,
         3649.0,
-        3645.5,
+        3645.60009765625,
         3651.5,
-        3649.10009765625,
+        3648.60009765625,
         3654.89990234375,
         3659.39990234375,
         3660.60009765625,
@@ -307,7 +311,7 @@
         3654.60009765625,
         3652.699951171875,
         3649.89990234375,
-        3649.5,
+        3649.300048828125,
         3648.60009765625,
         3650.699951171875,
         3647.800048828125,
@@ -321,7 +325,7 @@
         3645.800048828125,
         3648.0,
         3647.199951171875,
-        3647.5,
+        3647.60009765625,
         3649.0,
         3649.0,
         3648.800048828125,
@@ -332,10 +336,10 @@
         3643.89990234375,
         3643.300048828125,
         3644.800048828125,
-        3646.199951171875
+        3646.10009765625
       ],
       "ok": true,
-      "updated_at": "2026-12-25T00:12:20.017550+00:00"
+      "updated_at": "2026-12-25T05:52:07.300264+00:00"
     },
     "crude": {
       "price": 80.93,
@@ -356,7 +360,7 @@
         80.83000183105469,
         80.83999633789062,
         80.87999725341797,
-        80.7300033569336,
+        80.75,
         80.81999969482422,
         80.91999816894531,
         80.87000274658203,
@@ -370,12 +374,12 @@
         80.94999694824219,
         80.83000183105469,
         80.80000305175781,
-        80.79000091552734,
+        80.77999877929688,
         80.81999969482422,
         81.0,
         81.02999877929688,
         81.05000305175781,
-        81.08999633789062,
+        81.08000183105469,
         81.1500015258789,
         81.22000122070312,
         81.05000305175781,
@@ -387,7 +391,7 @@
         80.58000183105469
       ],
       "ok": true,
-      "updated_at": "2026-12-25T00:12:20.071016+00:00"
+      "updated_at": "2026-12-25T05:52:07.482608+00:00"
     },
     "us10y": {
       "price": 5.028,
@@ -439,14 +443,34 @@
         5.029999732971191
       ],
       "ok": true,
-      "updated_at": "2026-12-25T00:12:20.121270+00:00"
+      "updated_at": "2026-12-25T05:52:07.649547+00:00"
     }
   },
   "feeds": {
     "et": {
       "ok": true,
-      "updated_at": "2026-12-25T00:12:20.229234+00:00",
+      "updated_at": "2026-12-25T05:52:07.896943+00:00",
       "items": [
+        {
+          "title": "Indian real estate attracts $7 billion in institutional capital in 2026; domestic investments surge 77%",
+          "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/indian-real-estate-attracts-7-billion-in-institutional-capital-in-2026-domestic-investments-surge-77/articleshow/137032891.cms",
+          "pubDate": "2026-12-25T10:34:36+05:30"
+        },
+        {
+          "title": "Transline Technologies IPO: Samsung entities among 12 anchor investors as firm raises Rs 129 crore",
+          "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/transline-technologies-ipo-samsung-entities-among-12-anchor-investors-as-firm-raises-rs-129-crore/articleshow/137032834.cms",
+          "pubDate": "2026-12-25T10:25:09+05:30"
+        },
+        {
+          "title": "Sebi issues notice to Sundaram-Clayton for breach of norms",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-issues-notice-to-sundaram-clayton-for-breach-of-norms/articleshow/137031647.cms",
+          "pubDate": "2026-12-25T08:51:48+05:30"
+        },
+        {
+          "title": "Banks face margin squeeze as cheap deposit era ends",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/banks-face-margin-squeeze-as-cheap-deposit-era-ends/articleshow/137031459.cms",
+          "pubDate": "2026-12-25T08:42:09+05:30"
+        },
         {
           "title": "OYO shares surge 16% to hit new high, gain 33% over IPOprice; a look at key growth drivers and risks",
           "link": "https://economictimes.indiatimes.com/markets/stocks/news/oyo-shares-surge-16-to-hit-new-high-gain-33-over-ipoprice-a-look-at-key-growth-drivers-and-risks/articleshow/137011144.cms",
@@ -456,26 +480,6 @@
           "title": "Yes Bank shares zoom 10%, cross Rs 20 despite market gloom. Who's playing Santa to shareholders?",
           "link": "https://economictimes.indiatimes.com/markets/stocks/news/yes-bank-shares-zoom-10-cross-rs-20-despite-market-gloom-whos-playing-santa-to-shareholders/articleshow/137010071.cms",
           "pubDate": "2026-12-24T15:01:24+05:30"
-        },
-        {
-          "title": "Pace Digitek shares jump over 5%, rebound 28% from October lows. Here's why",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/pace-digitek-shares-jump-over-5-rebound-28-from-october-lows-heres-why/articleshow/137009744.cms",
-          "pubDate": "2026-12-24T14:55:36+05:30"
-        },
-        {
-          "title": "Infosys shares fall over 2%, down for second consecutive session. What are analysts saying ahead of Q3?",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/infosys-shares-fall-over-2-down-for-second-consecutive-session-what-are-analysts-saying-ahead-of-q3/articleshow/137009891.cms",
-          "pubDate": "2026-12-24T14:53:29+05:30"
-        },
-        {
-          "title": "JK Paper, West Coast Paper Mills, other paper stocks rally up to 18%. How AI may be driving the spike",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/jk-paper-west-coast-paper-mills-other-paper-stocks-rally-up-to-18-how-ai-may-be-driving-the-spike/articleshow/137007867.cms",
-          "pubDate": "2026-12-24T13:31:47+05:30"
-        },
-        {
-          "title": "Bosch shares tumble 8% as investors book profits after stock split, bonus-led rally",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/bosch-shares-tumble-8-as-investors-book-profits-after-stock-split-bonus-led-rally/articleshow/137003552.cms",
-          "pubDate": "2026-12-24T10:38:50+05:30"
         },
         {
           "title": "India's 10-year G-sec yield may ease to 7.1% by December-end, 6.75-7% by March 2027: SBI",
@@ -600,8 +604,8 @@
       ]
     },
     "mc": {
-      "ok": false,
-      "updated_at": "2026-12-24T14:32:28.160442+00:00",
+      "ok": true,
+      "updated_at": "2026-12-25T05:52:08.022336+00:00",
       "items": [
         {
           "title": "Buy HDFC Bank; target of Rs 1,850: ICICI Securities",
@@ -682,8 +686,68 @@
     },
     "lm": {
       "ok": true,
-      "updated_at": "2026-12-25T00:12:20.477349+00:00",
+      "updated_at": "2026-12-25T05:52:08.167164+00:00",
       "items": [
+        {
+          "title": "Best 10 bank stocks to buy: SBI, ICICI Bank, IDFC First Bank to Yes Bank — experts see up to 20% gain in 2027",
+          "link": "https://www.livemint.com/market/stock-market-news/best-10-bank-stocks-to-buy-sbi-icici-bank-idfc-first-bank-to-yes-bank-experts-see-up-to-20-gain-in-2027-11798172905612.html",
+          "pubDate": "2026-12-25T11:08:37+05:30"
+        },
+        {
+          "title": "RVNL vs IRFC vs RailTel vs IRCTC: Which railway PSU delivered better dividend in 2026? Cash payout, yield, other details",
+          "link": "https://www.livemint.com/market/stock-market-news/rvnl-vs-irfc-vs-railtel-vs-irctc-which-railway-psu-delivered-better-dividend-in-2026-cash-payout-yield-other-details-11798171067686.html",
+          "pubDate": "2026-12-25T10:32:26+05:30"
+        },
+        {
+          "title": "Gold rate down nearly 30% from record high: Experts unveil investment strategy for 2027",
+          "link": "https://www.livemint.com/market/stock-market-news/mcx-gold-rate-today-in-india-down-nearly-30-from-record-high-experts-unveil-this-strategy-for-investors-in-2027-11798172483868.html",
+          "pubDate": "2026-12-25T10:14:11+05:30"
+        },
+        {
+          "title": "Xerox stock rises over 110%: How surge in cyberattacks is helping 120-year-old printing company",
+          "link": "https://www.livemint.com/market/xerox-stock-rises-over-110-how-surge-in-cyberattacks-is-helping-120-year-old-printing-company-11798170185497.html",
+          "pubDate": "2026-12-25T09:25:36+05:30"
+        },
+        {
+          "title": "Dividend, buyback, stock split next week: Vedanta Aluminium, Indian Oil, RVNL among 8 stocks to watch | Record dates",
+          "link": "https://www.livemint.com/market/stock-market-news/dividend-buyback-stock-split-next-week-vedanta-aluminium-indian-oil-rvnl-among-8-stocks-to-watch-record-dates-11798170094167.html",
+          "pubDate": "2026-12-25T09:22:50+05:30"
+        },
+        {
+          "title": "GAIL, PNB, HAL: Best PSU stocks to buy before Budget in 2027;  check target prices",
+          "link": "https://www.livemint.com/market/stock-market-news/gail-pnb-hal-best-psu-stocks-to-buy-before-budget-in-2027-check-target-prices-11798167763681.html",
+          "pubDate": "2026-12-25T08:43:27+05:30"
+        },
+        {
+          "title": "US markets today: USA Rare Earth to MP Materials—why rare earth stocks are rising amid Santa rally? Explained",
+          "link": "https://www.livemint.com/market/stock-market-news/us-markets-today-usa-rare-earth-to-mp-materials-why-rare-earth-stocks-are-rising-amid-santa-rally-explained-11798164545491.html",
+          "pubDate": "2026-12-25T08:21:53+05:30"
+        },
+        {
+          "title": "Rising cyber threats put these four stocks on the radar",
+          "link": "https://www.livemint.com/market/stock-market-news/cybersecurity-stocks-india-best-cybersecurity-stocks-11798115316395.html",
+          "pubDate": "2026-12-25T08:00:20+05:30"
+        },
+        {
+          "title": "Eighth pay panel is the next consumption trigger: Icra’s Aditi Nayar",
+          "link": "https://www.livemint.com/market/mark-to-market/eighth-pay-panel-is-the-next-consumption-trigger-icra-s-aditi-nayar-11798092727803.html",
+          "pubDate": "2026-12-25T08:00:17+05:30"
+        },
+        {
+          "title": "US markets today: Up 92% in a month! Anthropic stock hits 52-week high; why is AI stock skyrocketing? 3 reasons",
+          "link": "https://www.livemint.com/market/stock-market-news/us-markets-today-up-92-in-a-month-anthropic-stock-hits-52-week-high-why-is-ai-stock-skyrocketing-3-reasons-11798161576608.html",
+          "pubDate": "2026-12-25T07:24:55+05:30"
+        },
+        {
+          "title": "Bonds suddenly look like good protection against an AI selloff",
+          "link": "https://www.livemint.com/market/bonds-suddenly-look-like-good-protection-against-an-ai-selloff-11798160445943.html",
+          "pubDate": "2026-12-25T06:39:11+05:30"
+        },
+        {
+          "title": "Stock market holiday: BSE, NSE closed today for Christmas? Here's full official trade holiday calendar",
+          "link": "https://www.livemint.com/market/stock-market-news/stock-market-holiday-bse-nse-closed-today-for-christmas-heres-full-official-trade-holiday-calendar-11798159531621.html",
+          "pubDate": "2026-12-25T06:35:02+05:30"
+        },
         {
           "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
           "link": "https://www.livemint.com/market/japan-stock-foreign-inflows-set-for-13-year-high-in-2026-11798156478754.html",
@@ -773,73 +837,18 @@
           "title": "800% rally in 7 years! Why is Motilal Oswal betting on this multibagger stock with 20% upside? Key growth triggers",
           "link": "https://www.livemint.com/market/stock-market-news/800-rally-in-7-years-why-is-motilal-oswal-betting-on-this-multibagger-stock-with-20-upside-key-growth-triggers-11798108842688.html",
           "pubDate": "2026-12-24T16:39:02+05:30"
-        },
-        {
-          "title": "Double Dhamaka! Shukra Medtech announces bonus issue and dividend payout; stock rockets 250% in 2026",
-          "link": "https://www.livemint.com/market/stock-market-news/double-dhamaka-shukra-medtech-announces-bonus-issue-and-dividend-payout-stock-rockets-250-in-2026-11798109472803.html",
-          "pubDate": "2026-12-24T16:28:08+05:30"
-        },
-        {
-          "title": "US-China truce fails to ease trade-war risks for stocks: Chip, rare-earth shares whipsaw; farm, aerospace next?",
-          "link": "https://www.livemint.com/market/uschina-truce-fails-to-ease-trade-war-risks-for-stocks-chip-rare-earth-shares-whipsaw-farm-aerospace-next-11798106979882.html",
-          "pubDate": "2026-12-24T16:15:42+05:30"
-        },
-        {
-          "title": "Smallcap stock surges 6% on  ₹200 crore fundraise, capex, US entry plans; shares up 174% YTD; buy?",
-          "link": "https://www.livemint.com/market/stock-market-news/smallcap-stock-surges-up-to-6-percent-on-rs-200-crore-fundraise-capex-us-entry-plans-shares-up-174-ytd-buy-11798103225133.html",
-          "pubDate": "2026-12-24T16:03:17+05:30"
-        },
-        {
-          "title": "RVNL dividend: Railway company announces  ₹1 payout per share; check record date and payment date",
-          "link": "https://www.livemint.com/market/stock-market-news/rvnl-dividend-railway-company-announces-rs-1-payout-per-share-check-record-date-and-payment-date-11798107864781.html",
-          "pubDate": "2026-12-24T15:59:12+05:30"
-        },
-        {
-          "title": "Adani Enterprises vs Adani Energy Solutions vs Adani Power vs Adani Green Energy: Best Adani stock to buy from experts",
-          "link": "https://www.livemint.com/market/stock-market-news/adani-enterprises-vs-adani-energy-solutions-vs-adani-power-vs-adani-green-energy-best-adani-stock-to-buy-from-experts-11798101903567.html",
-          "pubDate": "2026-12-24T15:26:37+05:30"
-        },
-        {
-          "title": "How IPO-bound PhonePe became a profitable fintech firm in H1FY27: Check expected timeline, issue size, dividend policy",
-          "link": "https://www.livemint.com/market/ipo/how-ipo-bound-phonepe-become-a-profitable-fintech-firm-in-h-1fy27-check-expected-timeline-issue-size-dividend-policy-11798103459881.html",
-          "pubDate": "2026-12-24T15:09:40+05:30"
-        },
-        {
-          "title": "Stock market holiday: BSE, NSE closed tomorrow for Christmas | Check official trade holiday calendar",
-          "link": "https://www.livemint.com/market/stock-market-news/stock-market-holiday-bse-nse-closed-tomorrow-for-christmas-check-official-trade-holiday-calendar-11798101622039.html",
-          "pubDate": "2026-12-24T14:48:59+05:30"
-        },
-        {
-          "title": "Penny stock under  ₹10 crashes 95% in 2026; do you own? Hint: It is a tobacco company",
-          "link": "https://www.livemint.com/market/stock-market-news/penny-stock-under-rs-10-crashes-95-in-2026-do-you-own-hint-it-is-a-tobacco-company-11798103091402.html",
-          "pubDate": "2026-12-24T14:38:58+05:30"
-        },
-        {
-          "title": "₹8.5 per share dividend: Do you own Can Fin Homes shares? Check record date to qualify for cash reward; yield, history",
-          "link": "https://www.livemint.com/market/stock-market-news/rs-8-5-per-share-dividend-do-you-own-can-fin-homes-shares-check-record-date-to-qualify-for-cash-reward-yield-history-11798100389197.html",
-          "pubDate": "2026-12-24T14:35:27+05:30"
-        },
-        {
-          "title": "IRCON dividend out! Navratna railway PSU declares payout - Check record date, amount, stock return, and other details",
-          "link": "https://www.livemint.com/market/stock-market-news/ircon-dividend-out-navratna-railway-psu-declares-payout-check-record-date-amount-stock-return-and-other-details-11798101860310.html",
-          "pubDate": "2026-12-24T14:30:33+05:30"
-        },
-        {
-          "title": "Nifty 50 target 2027: Can index hit 36,500 by year-end? Smallcase managers bet on defence, AI, manufacturing and financi",
-          "link": "https://www.livemint.com/market/stock-market-news/nifty-50-target-2027-can-index-hit-36-500-by-year-end-smallcase-managers-bet-on-defence-ai-manufacturing-and-financi-11798101332999.html",
-          "pubDate": "2026-12-24T14:21:04+05:30"
-        },
-        {
-          "title": "OYO Hotels share price zooms 15%, up 31% from IPO level; should you buy more or book profit?",
-          "link": "https://www.livemint.com/market/stock-market-news/oyo-hotels-share-price-zooms-15-up-31-from-ipo-level-should-you-buy-more-or-book-profit-11798100836359.html",
-          "pubDate": "2026-12-24T14:05:59+05:30"
         }
       ]
     },
     "bs": {
       "ok": true,
-      "updated_at": "2026-12-25T00:12:20.650999+00:00",
+      "updated_at": "2026-12-25T05:52:08.321127+00:00",
       "items": [
+        {
+          "title": "Stock market holiday: Are NSE, BSE closed on December 25 for Christmas?",
+          "link": "https://www.business-standard.com/markets/news/stock-market-holiday-are-nse-bse-closed-on-december-25-for-christmas-126122400596_1.html",
+          "pubDate": "2026-12-25T07:17:19+05:30"
+        },
         {
           "title": "Stocks get Christmas boost from US-China trade truce, dollar firm",
           "link": "https://www.business-standard.com/markets/news/stocks-get-christmas-boost-from-us-china-trade-truce-dollar-firm-126122401277_1.html",
@@ -984,17 +993,12 @@
           "title": "Jubilant Ingrevia up 13% on personal care deal; expert sees re-rating scope",
           "link": "https://www.business-standard.com/markets/news/jubilant-ingrevia-up-13-on-personal-care-deal-expert-sees-re-rating-scope-126122400168_1.html",
           "pubDate": "2026-12-24T09:45:17+05:30"
-        },
-        {
-          "title": "Paytm, Pine Labs fall up to 5% as Centre confirms UPI MDR rollout deferred",
-          "link": "https://www.business-standard.com/markets/news/payment-stocks-fall-up-to-5-6-as-centre-confirms-upi-mdr-rollout-deferred-126122400155_1.html",
-          "pubDate": "2026-12-24T09:37:17+05:30"
         }
       ]
     },
     "rbi": {
       "ok": true,
-      "updated_at": "2026-12-25T00:12:20.797099+00:00",
+      "updated_at": "2026-12-25T05:52:08.387827+00:00",
       "items": [
         {
           "title": "Auction of State Government Securities",

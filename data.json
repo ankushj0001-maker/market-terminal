@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T17:20:53.021061+00:00",
+  "generated_at": "2026-12-30T22:50:18.096595+00:00",
   "indices": {
     "nifty50": {
       "price": 25078.65,
@@ -68,7 +68,7 @@
         25078.650390625
       ],
       "ok": true,
-      "updated_at": "2026-12-30T17:20:50.597703+00:00"
+      "updated_at": "2026-12-30T22:50:16.955408+00:00"
     },
     "sensex": {
       "price": 81642.69,
@@ -137,7 +137,7 @@
         81642.6875
       ],
       "ok": true,
-      "updated_at": "2026-12-30T17:20:50.726466+00:00"
+      "updated_at": "2026-12-30T22:50:17.009912+00:00"
     },
     "banknifty": {
       "price": 62653.45,
@@ -206,7 +206,7 @@
         62653.44921875
       ],
       "ok": true,
-      "updated_at": "2026-12-30T17:20:50.834847+00:00"
+      "updated_at": "2026-12-30T22:50:17.066518+00:00"
     },
     "vix": {
       "price": 13.387,
@@ -275,19 +275,13 @@
         13.387499809265137
       ],
       "ok": true,
-      "updated_at": "2026-12-30T17:20:50.951936+00:00"
+      "updated_at": "2026-12-30T22:50:17.123856+00:00"
     },
     "usdinr": {
       "price": 93.675,
       "change": 0.108,
       "pct": 0.1154,
       "closes": [
-        93.6675033569336,
-        93.60749816894531,
-        93.62750244140625,
-        93.63999938964844,
-        93.65499877929688,
-        93.6500015258789,
         93.62750244140625,
         93.63249969482422,
         93.625,
@@ -341,52 +335,38 @@
         93.67500305175781,
         93.67500305175781,
         93.67500305175781,
+        93.67500305175781,
+        93.67500305175781,
+        93.67500305175781,
+        93.67500305175781,
+        93.67500305175781,
+        93.67500305175781,
         93.67500305175781
       ],
       "ok": true,
-      "updated_at": "2026-12-30T17:20:51.060960+00:00"
+      "updated_at": "2026-12-30T22:50:17.181597+00:00"
     },
     "gold": {
-      "price": 3529.5,
-      "change": -34.7,
-      "pct": -0.9736,
+      "price": 3537.0,
+      "change": -27.2,
+      "pct": -0.7631,
       "closes": [],
       "ok": true,
-      "updated_at": "2026-12-30T17:20:51.170059+00:00"
+      "updated_at": "2026-12-30T22:50:17.232113+00:00"
     },
     "crude": {
-      "price": 76.89,
-      "change": -2.04,
-      "pct": -2.5846,
+      "price": 77.43,
+      "change": -1.5,
+      "pct": -1.9004,
       "closes": [],
       "ok": true,
-      "updated_at": "2026-12-30T17:20:51.283334+00:00"
+      "updated_at": "2026-12-30T22:50:17.292711+00:00"
     },
     "us10y": {
-      "price": 5.052,
-      "change": -0.012,
-      "pct": -0.237,
+      "price": 5.056,
+      "change": -0.008,
+      "pct": -0.158,
       "closes": [
-        5.085000038146973,
-        5.086999893188477,
-        5.0929999351501465,
-        5.091000080108643,
-        5.085000038146973,
-        5.079999923706055,
-        5.075999736785889,
-        5.070000171661377,
-        5.074000358581543,
-        5.075999736785889,
-        5.079999923706055,
-        5.083000183105469,
-        5.083000183105469,
-        5.079999923706055,
-        5.058000087738037,
-        5.058000087738037,
-        5.061999797821045,
-        5.064000129699707,
-        5.059999942779541,
-        5.064000129699707,
         5.059999942779541,
         5.065999984741211,
         5.067999839782715,
@@ -412,16 +392,50 @@
         5.061999797821045,
         5.061999797821045,
         5.052000045776367,
-        5.052000045776367
+        5.056000232696533,
+        5.056000232696533,
+        5.061999797821045,
+        5.059999942779541,
+        5.059999942779541,
+        5.059999942779541,
+        5.064000129699707,
+        5.061999797821045,
+        5.059999942779541,
+        5.061999797821045,
+        5.061999797821045,
+        5.061999797821045,
+        5.064000129699707,
+        5.059999942779541,
+        5.059999942779541,
+        5.059999942779541,
+        5.059999942779541,
+        5.061999797821045,
+        5.064000129699707,
+        5.064000129699707,
+        5.064000129699707,
+        5.061999797821045,
+        5.061999797821045,
+        5.059999942779541,
+        5.059999942779541,
+        5.056000232696533,
+        5.052000045776367,
+        5.050000190734863,
+        5.050000190734863,
+        5.056000232696533,
+        5.058000087738037,
+        5.059999942779541,
+        5.058000087738037,
+        5.058000087738037,
+        5.056000232696533
       ],
       "ok": true,
-      "updated_at": "2026-12-30T17:20:51.394978+00:00"
+      "updated_at": "2026-12-30T22:50:17.355442+00:00"
     }
   },
   "feeds": {
     "et": {
       "ok": true,
-      "updated_at": "2026-12-30T17:20:51.488468+00:00",
+      "updated_at": "2026-12-30T22:50:17.485648+00:00",
       "items": [
         {
           "title": "Sagar Defence shares wipe out listing gains, tumble 10%. Did valuation concerns bite?",
@@ -576,7 +590,7 @@
       ]
     },
     "mc": {
-      "ok": true,
+      "ok": false,
       "updated_at": "2026-12-30T17:20:51.839981+00:00",
       "items": [
         {
@@ -658,8 +672,33 @@
     },
     "lm": {
       "ok": true,
-      "updated_at": "2026-12-30T17:20:52.003273+00:00",
+      "updated_at": "2026-12-30T22:50:17.712594+00:00",
       "items": [
+        {
+          "title": "Gold Dips as Fed Minutes Signal More Interest-Rate Hikes in 2027",
+          "link": "https://www.livemint.com/market/gold-dips-as-fed-minutes-signal-more-interest-rate-hikes-in-2027-11798663102077.html",
+          "pubDate": "2026-12-31T02:08:21+05:30"
+        },
+        {
+          "title": "Gold Wavers as Traders Look to Fed Minutes for Clues on Rates",
+          "link": "https://www.livemint.com/market/gold-wavers-as-traders-look-to-fed-minutes-for-clues-on-rates-11798660714031.html",
+          "pubDate": "2026-12-31T01:28:33+05:30"
+        },
+        {
+          "title": "World shares stay down after Fed minutes, oil drops as US inventories rise",
+          "link": "https://www.livemint.com/market/world-shares-stay-down-after-fed-minutes-oil-drops-as-us-inventories-rise-11798659797641.html",
+          "pubDate": "2026-12-31T01:13:17+05:30"
+        },
+        {
+          "title": "Corn and soybean futures dip as dollar firms, crude sags",
+          "link": "https://www.livemint.com/market/corn-and-soybean-futures-dip-as-dollar-firms-crude-sags-11798658445210.html",
+          "pubDate": "2026-12-31T00:50:44+05:30"
+        },
+        {
+          "title": "Aluminum Slumps With Market Moving From Shortage to Surplus",
+          "link": "https://www.livemint.com/market/aluminum-slumps-with-market-moving-from-shortage-to-surplus-11798656351584.html",
+          "pubDate": "2026-12-31T00:15:51+05:30"
+        },
         {
           "title": "Infosys stock to be in focus as company may announce 4-6% salary hikes in January 2027: Report. Stock down 33% in 2026",
           "link": "https://www.livemint.com/market/stock-market-news/infosys-stock-to-be-in-focus-as-company-may-announce-4-6-salary-hikes-in-january-2027-report-stock-down-33-in-2026-11798643251017.html",
@@ -784,31 +823,6 @@
           "title": "Yes Bank in middle of a genuine core-operating turnaround as Q2 FY27 PAT  ₹1,080 cr, zooms 65% Y-o-Y",
           "link": "https://www.livemint.com/market/yes-bank-in-middle-of-a-genuine-core-operating-turnaround-as-q2-fy27-pat-1-080-cr-zooms-65-yoy-11798618850093.html",
           "pubDate": "2026-12-30T14:17:37+05:30"
-        },
-        {
-          "title": "Newly listed stock Ujin Pharma hits new record high amid market rally | Is it time to book profits? Expert views",
-          "link": "https://www.livemint.com/market/stock-market-news/newly-listed-stock-ujin-pharma-hits-new-record-high-amid-market-rally-is-it-time-to-book-profits-expert-views-11798618820746.html",
-          "pubDate": "2026-12-30T14:14:35+05:30"
-        },
-        {
-          "title": "Patanjali Foods shares: What's behind mega 27% stock crash? At 52-week low ahead of board meeting for buyback",
-          "link": "https://www.livemint.com/market/stock-market-news/patanjali-foods-shares-whats-behind-mega-27-stock-crash-at-52-week-low-ahead-of-board-meeting-for-buyback-11798619562335.html",
-          "pubDate": "2026-12-30T14:09:10+05:30"
-        },
-        {
-          "title": "Turkey Tweaks Free-Float Rules to Appease MSCI, Protect Status",
-          "link": "https://www.livemint.com/market/turkey-tweaks-free-float-rules-to-appease-msci-protect-status-11798619890450.html",
-          "pubDate": "2026-12-30T14:08:10+05:30"
-        },
-        {
-          "title": "Quick Heal shares hit 5% lower circuit after 131% rally: What's triggering the latest sell-off in cybersecurity stock?",
-          "link": "https://www.livemint.com/market/stock-market-news/quick-heal-shares-hit-5-lower-circuit-after-131-rally-whats-triggering-the-latest-sell-off-in-cybersecurity-stock-11798616646597.html",
-          "pubDate": "2026-12-30T13:54:34+05:30"
-        },
-        {
-          "title": "Smallcap realty stock tanks 24% in 6 days despite 55-60% revenue, PAT growth outlook in FY27,  ₹20K cr project pipeline",
-          "link": "https://www.livemint.com/market/stock-market-news/smallcap-realty-stock-down-24-in-6-days-despite-55-60-revenue-pat-growth-outlook-in-fy27-rs-20000-crore-project-pipeline-11798613969496.html",
-          "pubDate": "2026-12-30T13:46:32+05:30"
         }
       ]
     },
@@ -970,7 +984,7 @@
     },
     "rbi": {
       "ok": true,
-      "updated_at": "2026-12-30T17:20:53.021046+00:00",
+      "updated_at": "2026-12-30T22:50:18.096580+00:00",
       "items": [
         {
           "title": "RBI releases the Financial Stability Report, December 2026",

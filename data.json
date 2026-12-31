@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:10:08.732358+00:00",
+  "generated_at": "2026-12-31T23:28:39.433419+00:00",
   "indices": {
     "nifty50": {
       "price": 25309.9,
@@ -8,13 +8,13 @@
       "closes": [
         25081.900390625,
         25083.349609375,
-        25099.44921875,
+        25099.900390625,
         25118.900390625,
-        25113.55078125,
+        25113.44921875,
         25115.19921875,
         25115.150390625,
         25108.30078125,
-        25106.25,
+        25106.400390625,
         25092.69921875,
         25081.900390625,
         25077.150390625,
@@ -22,7 +22,7 @@
         25080.849609375,
         25081.5,
         25088.94921875,
-        25071.0,
+        25070.94921875,
         25088.5,
         25073.599609375,
         25074.69921875,
@@ -42,33 +42,33 @@
         25203.849609375,
         25181.650390625,
         25144.19921875,
-        25146.55078125,
-        25145.69921875,
+        25147.19921875,
         25146.0,
+        25145.69921875,
         25157.94921875,
         25158.099609375,
         25149.05078125,
         25148.150390625,
-        25175.25,
+        25175.5,
         25197.25,
-        25204.400390625,
+        25204.30078125,
         25184.900390625,
         25186.150390625,
         25201.80078125,
         25194.19921875,
-        25186.44921875,
+        25186.400390625,
         25206.0,
-        25188.19921875,
+        25188.30078125,
         25222.80078125,
         25225.55078125,
         25243.0,
         25251.900390625,
-        25260.25,
+        25260.75,
         25258.849609375,
         25309.900390625
       ],
       "ok": true,
-      "updated_at": "2026-12-31T18:10:07.499793+00:00"
+      "updated_at": "2026-12-31T23:28:37.074584+00:00"
     },
     "sensex": {
       "price": 82115.24,
@@ -137,15 +137,15 @@
         82115.2421875
       ],
       "ok": true,
-      "updated_at": "2026-12-31T18:10:07.559937+00:00"
+      "updated_at": "2026-12-31T23:28:37.208766+00:00"
     },
     "banknifty": {
       "price": 62959.55,
       "change": 109.75,
       "pct": 0.1746,
       "closes": [
-        62337.8984375,
-        62394.80078125,
+        62339.30078125,
+        62392.1484375,
         62419.1015625,
         62455.80078125,
         62466.1484375,
@@ -186,7 +186,7 @@
         62608.5,
         62615.5,
         62590.44921875,
-        62559.05078125,
+        62563.8515625,
         62601.75,
         62702.80078125,
         62723.3984375,
@@ -198,15 +198,15 @@
         62737.8984375,
         62691.6484375,
         62780.80078125,
-        62798.0,
-        62828.19921875,
+        62796.5,
+        62826.5,
         62850.55078125,
-        62845.80078125,
+        62845.19921875,
         62836.6015625,
         62959.55078125
       ],
       "ok": true,
-      "updated_at": "2026-12-31T18:10:07.627278+00:00"
+      "updated_at": "2026-12-31T23:28:37.338566+00:00"
     },
     "vix": {
       "price": 13.387,
@@ -275,7 +275,7 @@
         13.387499809265137
       ],
       "ok": true,
-      "updated_at": "2026-12-31T18:10:07.689119+00:00"
+      "updated_at": "2026-12-31T23:28:37.511261+00:00"
     },
     "usdinr": {
       "price": 93.58,
@@ -344,49 +344,29 @@
         93.58000183105469
       ],
       "ok": true,
-      "updated_at": "2026-12-31T18:10:07.750827+00:00"
+      "updated_at": "2026-12-31T23:28:37.678845+00:00"
     },
     "gold": {
-      "price": 3593.7,
-      "change": 60.1,
-      "pct": 1.7008,
+      "price": 3588.9,
+      "change": 55.3,
+      "pct": 1.565,
       "closes": [],
       "ok": true,
-      "updated_at": "2026-12-31T18:10:07.808142+00:00"
+      "updated_at": "2026-12-31T23:28:37.848276+00:00"
     },
     "crude": {
-      "price": 80.94,
-      "change": 4.58,
-      "pct": 5.9979,
+      "price": 80.64,
+      "change": 4.28,
+      "pct": 5.605,
       "closes": [],
       "ok": true,
-      "updated_at": "2026-12-31T18:10:07.879787+00:00"
+      "updated_at": "2026-12-31T23:28:37.989567+00:00"
     },
     "us10y": {
-      "price": 5.189,
-      "change": 0.133,
-      "pct": 2.6305,
+      "price": 5.2,
+      "change": 0.144,
+      "pct": 2.8481,
       "closes": [
-        5.138000011444092,
-        5.1479997634887695,
-        5.154000282287598,
-        5.1519999504089355,
-        5.144000053405762,
-        5.140000343322754,
-        5.1419997215271,
-        5.144000053405762,
-        5.144000053405762,
-        5.150000095367432,
-        5.1519999504089355,
-        5.1579999923706055,
-        5.166999816894531,
-        5.171000003814697,
-        5.175000190734863,
-        5.175000190734863,
-        5.171000003814697,
-        5.175000190734863,
-        5.171000003814697,
-        5.166999816894531,
         5.1610002517700195,
         5.171000003814697,
         5.171000003814697,
@@ -422,16 +402,40 @@
         5.186999797821045,
         5.189000129699707,
         5.186999797821045,
-        5.189000129699707
+        5.196000099182129,
+        5.189000129699707,
+        5.202000141143799,
+        5.202000141143799,
+        5.202000141143799,
+        5.203999996185303,
+        5.206000328063965,
+        5.203999996185303,
+        5.206000328063965,
+        5.199999809265137,
+        5.206000328063965,
+        5.203999996185303,
+        5.208000183105469,
+        5.210000038146973,
+        5.208000183105469,
+        5.208000183105469,
+        5.208000183105469,
+        5.206000328063965,
+        5.206000328063965,
+        5.199999809265137,
+        5.199999809265137,
+        5.199999809265137,
+        5.199999809265137,
+        5.199999809265137,
+        5.199999809265137
       ],
       "ok": true,
-      "updated_at": "2026-12-31T18:10:07.972832+00:00"
+      "updated_at": "2026-12-31T23:28:38.127391+00:00"
     }
   },
   "feeds": {
     "et": {
       "ok": true,
-      "updated_at": "2026-12-31T18:10:08.069021+00:00",
+      "updated_at": "2026-12-31T23:28:38.282537+00:00",
       "items": [
         {
           "title": "Tejas Networks shares surge 6% after signing 4G telecom equipment supply deal with international customer",
@@ -586,7 +590,7 @@
       ]
     },
     "mc": {
-      "ok": true,
+      "ok": false,
       "updated_at": "2026-12-31T18:10:08.159296+00:00",
       "items": [
         {
@@ -668,8 +672,33 @@
     },
     "lm": {
       "ok": true,
-      "updated_at": "2026-12-31T18:10:08.282811+00:00",
+      "updated_at": "2026-12-31T23:28:38.426430+00:00",
       "items": [
+        {
+          "title": "US Treasury Benchmark Ends the Year at Highest Level Since 1999",
+          "link": "https://www.livemint.com/market/us-treasury-benchmark-ends-the-year-at-highest-level-since-1999-11798754544347.html",
+          "pubDate": "2027-01-01T03:32:23+05:30"
+        },
+        {
+          "title": "Bitcoin Briefly Tops $50,000 on Quantum Security Plan Optimism",
+          "link": "https://www.livemint.com/market/bitcoin-briefly-tops-50-000-on-quantum-security-plan-optimism-11798751906080.html",
+          "pubDate": "2027-01-01T02:48:25+05:30"
+        },
+        {
+          "title": "Dollar posts best year in a decade",
+          "link": "https://www.livemint.com/market/dollar-posts-best-year-in-a-decade-11798746827923.html",
+          "pubDate": "2027-01-01T01:23:47+05:30"
+        },
+        {
+          "title": "Fed rate hike fears drag gold towards worst annual loss since 2013",
+          "link": "https://www.livemint.com/market/fed-rate-hike-fears-drag-gold-towards-worst-annual-loss-since-2013-11798743723087.html",
+          "pubDate": "2027-01-01T00:32:02+05:30"
+        },
+        {
+          "title": "Private Credit Finds Opportunity in AI Boom That Rattled It",
+          "link": "https://www.livemint.com/market/private-credit-finds-opportunity-in-ai-boom-that-rattled-it-11798741950287.html",
+          "pubDate": "2027-01-01T00:02:29+05:30"
+        },
         {
           "title": "From defensive play to wealth creators: How pharma stocks stole the show in India's equity market in 2026",
           "link": "https://www.livemint.com/market/stock-market-news/from-defensive-play-to-wealth-creators-how-pharma-stocks-stole-the-show-in-indias-equity-market-in-2026-11798727565059.html",
@@ -794,31 +823,6 @@
           "title": "Jeena Sikho Lifecare shares rally 18% after recent crash, biggest 1-day surge since June. What triggered the turnaround?",
           "link": "https://www.livemint.com/market/stock-market-news/jeena-sikho-lifecare-shares-rally-18-after-recent-crash-biggest-1-day-surge-since-june-what-triggered-the-turnaround-11798701615958.html",
           "pubDate": "2026-12-31T13:07:28+05:30"
-        },
-        {
-          "title": "Small-cap stock falls 7% today after 23% fall in 2026; nears 52-week low | Brokerages remain bullish | Target, SL",
-          "link": "https://www.livemint.com/market/stock-market-news/smallcap-stock-motherson-sumi-wiring-falls-7-today-after-23-fall-in-2026-brokerages-remain-bullish-11798701022040.html",
-          "pubDate": "2026-12-31T13:06:11+05:30"
-        },
-        {
-          "title": "Polycab India vs KEI Industries vs Havells India vs RR Kabel vs Finolex Cables: Best cable stocks to buy? Target, SL",
-          "link": "https://www.livemint.com/market/stock-market-news/polycab-india-vs-kei-industries-vs-havells-india-vs-rr-kabel-vs-finolex-cables-best-cable-stocks-to-buy-target-sl-11798699100523.html",
-          "pubDate": "2026-12-31T13:01:45+05:30"
-        },
-        {
-          "title": "Gold, silver MCX rates today: Why precious metals are rising? 24 carat gold prices in Delhi, Mumbai, Chennai, Kolkata",
-          "link": "https://www.livemint.com/market/commodities/gold-silver-price-today-why-precious-metals-are-rising-check-24-carat-gold-rate-in-delhi-mumbai-chennai-kolkata-11798699496825.html",
-          "pubDate": "2026-12-31T12:53:23+05:30"
-        },
-        {
-          "title": "Is US stock market open on New Year's Eve, New Year's Day? What Indian &amp; global investors should know | Holiday details",
-          "link": "https://www.livemint.com/market/stock-market-news/is-us-stock-market-open-on-new-years-eve-new-years-day-what-indian-global-investors-should-know-holiday-deta-11798700033244.html",
-          "pubDate": "2026-12-31T12:30:55+05:30"
-        },
-        {
-          "title": "Why Hindustan Copper, Polycab India, KEI Industries shares are rising today? Explained",
-          "link": "https://www.livemint.com/market/stock-market-news/why-hindustan-copper-polycab-india-kei-industries-shares-are-rising-today-explained-11798697554300.html",
-          "pubDate": "2026-12-31T12:21:25+05:30"
         }
       ]
     },
@@ -979,7 +983,7 @@
       ]
     },
     "rbi": {
-      "ok": true,
+      "ok": false,
       "updated_at": "2026-12-31T18:10:08.732342+00:00",
       "items": [
         {
